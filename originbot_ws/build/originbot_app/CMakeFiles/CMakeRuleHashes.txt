@@ -1,0 +1,12 @@
+# Hashes of file build rules.
+a5de5c9774f5e63a4756db1034a81250 CMakeFiles/originbot_app_uninstall
+4df5db9f168ce506d7aa24ea2c759ed6 include/moc_RobotAlgorithm.cpp
+7f1e462435272b5ec09e52a547d1671f include/moc_mainwindow.cpp
+a89f21862bb1f98aff12f239939fb030 include/moc_rclcomm.cpp
+369602cb6a61ab40055670f08e9de3b1 include/moc_roboGLWidget.cpp
+48ab31f967c229dcc63e37ac7456af01 include/moc_roboImg.cpp
+3f553baf6a27233ad9d953229ec26513 include/moc_roboItem.cpp
+4f866b86c5ab362355dedc1c7789d9ca qrc_image.cpp
+2f68f73193e0162cb935e980a300601a qrc_images.cpp
+7dd53565285af25ef6f820da767d707c qrc_media.cpp
+c97d74f352f0ae197eeeb596b60f781c ui_mainwindow.h

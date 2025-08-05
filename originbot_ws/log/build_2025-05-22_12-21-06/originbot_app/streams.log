@@ -1,0 +1,22 @@
+[0.271s] Invoking command in '/home/lzh/Desktop/originbot_ws/build/originbot_app': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lzh/Desktop/originbot_ws/build/originbot_app -- -j8 -l8
+[1.052s] [100%] Built target originbot_app
+[1.052s] Invoked command in '/home/lzh/Desktop/originbot_ws/build/originbot_app' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lzh/Desktop/originbot_ws/build/originbot_app -- -j8 -l8
+[1.061s] Invoking command in '/home/lzh/Desktop/originbot_ws/build/originbot_app': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/lzh/Desktop/originbot_ws/build/originbot_app
+[1.073s] -- Install configuration: ""
+[1.073s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_app/lib/originbot_app/originbot_app
+[1.073s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_app/share/ament_index/resource_index/package_run_dependencies/originbot_app
+[1.073s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_app/share/ament_index/resource_index/parent_prefix_path/originbot_app
+[1.073s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/environment/ament_prefix_path.sh
+[1.073s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/environment/ament_prefix_path.dsv
+[1.073s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/environment/path.sh
+[1.074s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/environment/path.dsv
+[1.074s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/local_setup.bash
+[1.074s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/local_setup.sh
+[1.074s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/local_setup.zsh
+[1.074s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/local_setup.dsv
+[1.075s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/package.dsv
+[1.075s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_app/share/ament_index/resource_index/packages/originbot_app
+[1.075s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/cmake/originbot_appConfig.cmake
+[1.075s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/cmake/originbot_appConfig-version.cmake
+[1.075s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/package.xml
+[1.103s] Invoked command in '/home/lzh/Desktop/originbot_ws/build/originbot_app' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/lzh/Desktop/originbot_ws/build/originbot_app

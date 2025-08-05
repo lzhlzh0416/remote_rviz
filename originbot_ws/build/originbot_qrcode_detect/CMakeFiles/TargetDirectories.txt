@@ -1,0 +1,10 @@
+/home/lzh/Desktop/originbot_ws/build/originbot_qrcode_detect/CMakeFiles/uninstall.dir
+/home/lzh/Desktop/originbot_ws/build/originbot_qrcode_detect/CMakeFiles/originbot_qrcode_detect_uninstall.dir
+/home/lzh/Desktop/originbot_ws/build/originbot_qrcode_detect/CMakeFiles/qr_decoder.dir
+/home/lzh/Desktop/originbot_ws/build/originbot_qrcode_detect/CMakeFiles/test.dir
+/home/lzh/Desktop/originbot_ws/build/originbot_qrcode_detect/CMakeFiles/edit_cache.dir
+/home/lzh/Desktop/originbot_ws/build/originbot_qrcode_detect/CMakeFiles/rebuild_cache.dir
+/home/lzh/Desktop/originbot_ws/build/originbot_qrcode_detect/CMakeFiles/list_install_components.dir
+/home/lzh/Desktop/originbot_ws/build/originbot_qrcode_detect/CMakeFiles/install.dir
+/home/lzh/Desktop/originbot_ws/build/originbot_qrcode_detect/CMakeFiles/install/local.dir
+/home/lzh/Desktop/originbot_ws/build/originbot_qrcode_detect/CMakeFiles/install/strip.dir

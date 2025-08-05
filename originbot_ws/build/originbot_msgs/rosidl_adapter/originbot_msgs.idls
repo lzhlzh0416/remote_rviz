@@ -1,0 +1,4 @@
+/home/lzh/Desktop/originbot_ws/build/originbot_msgs/rosidl_adapter/originbot_msgs:msg/OriginbotStatus.idl
+/home/lzh/Desktop/originbot_ws/build/originbot_msgs/rosidl_adapter/originbot_msgs:srv/OriginbotBuzzer.idl
+/home/lzh/Desktop/originbot_ws/build/originbot_msgs/rosidl_adapter/originbot_msgs:srv/OriginbotLed.idl
+/home/lzh/Desktop/originbot_ws/build/originbot_msgs/rosidl_adapter/originbot_msgs:srv/OriginbotPID.idl

@@ -1,0 +1,4 @@
+Invoking command in '/home/lzh/Desktop/originbot_ws/build/originbot_send_goal': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lzh/Desktop/originbot_ws/build/originbot_send_goal -- -j8 -l8
+Invoked command in '/home/lzh/Desktop/originbot_ws/build/originbot_send_goal' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lzh/Desktop/originbot_ws/build/originbot_send_goal -- -j8 -l8
+Invoking command in '/home/lzh/Desktop/originbot_ws/build/originbot_send_goal': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/lzh/Desktop/originbot_ws/build/originbot_send_goal
+Invoked command in '/home/lzh/Desktop/originbot_ws/build/originbot_send_goal' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/lzh/Desktop/originbot_ws/build/originbot_send_goal

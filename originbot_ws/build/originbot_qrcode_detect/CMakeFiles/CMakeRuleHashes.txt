@@ -1,0 +1,2 @@
+# Hashes of file build rules.
+b660f8b16470c922e0df92e8cbb0a8d6 CMakeFiles/originbot_qrcode_detect_uninstall

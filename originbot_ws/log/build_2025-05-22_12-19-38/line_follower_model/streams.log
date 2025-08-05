@@ -1,0 +1,52 @@
+[2.041s] Invoking command in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_deeplearning/line_follower_model': PYTHONPATH=/home/lzh/Desktop/originbot_ws/build/line_follower_model/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lzh/Desktop/originbot_ws/install/line_follower_model/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/line_follower_model build --build-base /home/lzh/Desktop/originbot_ws/build/line_follower_model/build install --record /home/lzh/Desktop/originbot_ws/build/line_follower_model/install.log --single-version-externally-managed install_data
+[2.312s] running egg_info
+[2.312s] creating ../../../../build/line_follower_model/line_follower_model.egg-info
+[2.313s] writing ../../../../build/line_follower_model/line_follower_model.egg-info/PKG-INFO
+[2.313s] writing dependency_links to ../../../../build/line_follower_model/line_follower_model.egg-info/dependency_links.txt
+[2.313s] writing entry points to ../../../../build/line_follower_model/line_follower_model.egg-info/entry_points.txt
+[2.313s] writing requirements to ../../../../build/line_follower_model/line_follower_model.egg-info/requires.txt
+[2.313s] writing top-level names to ../../../../build/line_follower_model/line_follower_model.egg-info/top_level.txt
+[2.313s] writing manifest file '../../../../build/line_follower_model/line_follower_model.egg-info/SOURCES.txt'
+[2.316s] reading manifest file '../../../../build/line_follower_model/line_follower_model.egg-info/SOURCES.txt'
+[2.317s] writing manifest file '../../../../build/line_follower_model/line_follower_model.egg-info/SOURCES.txt'
+[2.317s] running build
+[2.317s] running build_py
+[2.317s] creating /home/lzh/Desktop/originbot_ws/build/line_follower_model/build
+[2.317s] creating /home/lzh/Desktop/originbot_ws/build/line_follower_model/build/lib
+[2.317s] creating /home/lzh/Desktop/originbot_ws/build/line_follower_model/build/lib/line_follower_model
+[2.317s] copying line_follower_model/training_member_function.py -> /home/lzh/Desktop/originbot_ws/build/line_follower_model/build/lib/line_follower_model
+[2.317s] copying line_follower_model/generate_onnx_member_function.py -> /home/lzh/Desktop/originbot_ws/build/line_follower_model/build/lib/line_follower_model
+[2.318s] copying line_follower_model/line_follower_model.py -> /home/lzh/Desktop/originbot_ws/build/line_follower_model/build/lib/line_follower_model
+[2.318s] copying line_follower_model/annotation_member_function.py -> /home/lzh/Desktop/originbot_ws/build/line_follower_model/build/lib/line_follower_model
+[2.318s] copying line_follower_model/verify.py -> /home/lzh/Desktop/originbot_ws/build/line_follower_model/build/lib/line_follower_model
+[2.318s] copying line_follower_model/__init__.py -> /home/lzh/Desktop/originbot_ws/build/line_follower_model/build/lib/line_follower_model
+[2.318s] running install
+[2.318s] running install_lib
+[2.320s] creating /home/lzh/Desktop/originbot_ws/install/line_follower_model/lib/python3.10/site-packages/line_follower_model
+[2.320s] copying /home/lzh/Desktop/originbot_ws/build/line_follower_model/build/lib/line_follower_model/training_member_function.py -> /home/lzh/Desktop/originbot_ws/install/line_follower_model/lib/python3.10/site-packages/line_follower_model
+[2.321s] copying /home/lzh/Desktop/originbot_ws/build/line_follower_model/build/lib/line_follower_model/generate_onnx_member_function.py -> /home/lzh/Desktop/originbot_ws/install/line_follower_model/lib/python3.10/site-packages/line_follower_model
+[2.321s] copying /home/lzh/Desktop/originbot_ws/build/line_follower_model/build/lib/line_follower_model/line_follower_model.py -> /home/lzh/Desktop/originbot_ws/install/line_follower_model/lib/python3.10/site-packages/line_follower_model
+[2.321s] copying /home/lzh/Desktop/originbot_ws/build/line_follower_model/build/lib/line_follower_model/annotation_member_function.py -> /home/lzh/Desktop/originbot_ws/install/line_follower_model/lib/python3.10/site-packages/line_follower_model
+[2.322s] copying /home/lzh/Desktop/originbot_ws/build/line_follower_model/build/lib/line_follower_model/verify.py -> /home/lzh/Desktop/originbot_ws/install/line_follower_model/lib/python3.10/site-packages/line_follower_model
+[2.322s] copying /home/lzh/Desktop/originbot_ws/build/line_follower_model/build/lib/line_follower_model/__init__.py -> /home/lzh/Desktop/originbot_ws/install/line_follower_model/lib/python3.10/site-packages/line_follower_model
+[2.322s] byte-compiling /home/lzh/Desktop/originbot_ws/install/line_follower_model/lib/python3.10/site-packages/line_follower_model/training_member_function.py to training_member_function.cpython-310.pyc
+[2.328s] byte-compiling /home/lzh/Desktop/originbot_ws/install/line_follower_model/lib/python3.10/site-packages/line_follower_model/generate_onnx_member_function.py to generate_onnx_member_function.cpython-310.pyc
+[2.329s] byte-compiling /home/lzh/Desktop/originbot_ws/install/line_follower_model/lib/python3.10/site-packages/line_follower_model/line_follower_model.py to line_follower_model.cpython-310.pyc
+[2.329s] byte-compiling /home/lzh/Desktop/originbot_ws/install/line_follower_model/lib/python3.10/site-packages/line_follower_model/annotation_member_function.py to annotation_member_function.cpython-310.pyc
+[2.329s] byte-compiling /home/lzh/Desktop/originbot_ws/install/line_follower_model/lib/python3.10/site-packages/line_follower_model/verify.py to verify.cpython-310.pyc
+[2.329s] byte-compiling /home/lzh/Desktop/originbot_ws/install/line_follower_model/lib/python3.10/site-packages/line_follower_model/__init__.py to __init__.cpython-310.pyc
+[2.329s] running install_data
+[2.329s] creating /home/lzh/Desktop/originbot_ws/install/line_follower_model/share/ament_index
+[2.329s] creating /home/lzh/Desktop/originbot_ws/install/line_follower_model/share/ament_index/resource_index
+[2.329s] creating /home/lzh/Desktop/originbot_ws/install/line_follower_model/share/ament_index/resource_index/packages
+[2.329s] copying resource/line_follower_model -> /home/lzh/Desktop/originbot_ws/install/line_follower_model/share/ament_index/resource_index/packages
+[2.329s] copying package.xml -> /home/lzh/Desktop/originbot_ws/install/line_follower_model/share/line_follower_model
+[2.330s] running install_egg_info
+[2.337s] Copying ../../../../build/line_follower_model/line_follower_model.egg-info to /home/lzh/Desktop/originbot_ws/install/line_follower_model/lib/python3.10/site-packages/line_follower_model-0.0.0-py3.10.egg-info
+[2.337s] running install_scripts
+[2.371s] Installing annotation script to /home/lzh/Desktop/originbot_ws/install/line_follower_model/lib/line_follower_model
+[2.375s] Installing generate_onnx script to /home/lzh/Desktop/originbot_ws/install/line_follower_model/lib/line_follower_model
+[2.375s] Installing line_follower_model script to /home/lzh/Desktop/originbot_ws/install/line_follower_model/lib/line_follower_model
+[2.376s] Installing training script to /home/lzh/Desktop/originbot_ws/install/line_follower_model/lib/line_follower_model
+[2.376s] writing list of installed files to '/home/lzh/Desktop/originbot_ws/build/line_follower_model/install.log'
+[2.454s] Invoked command in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_deeplearning/line_follower_model' returned '0': PYTHONPATH=/home/lzh/Desktop/originbot_ws/build/line_follower_model/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lzh/Desktop/originbot_ws/install/line_follower_model/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/line_follower_model build --build-base /home/lzh/Desktop/originbot_ws/build/line_follower_model/build install --record /home/lzh/Desktop/originbot_ws/build/line_follower_model/install.log --single-version-externally-managed install_data

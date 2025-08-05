@@ -1,0 +1,49 @@
+-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found sensor_msgs: 4.8.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+-- Found image_transport: 3.1.11 (/opt/ros/humble/share/image_transport/cmake)
+-- Checking for one of the modules 'zbar'
+-- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'copyright' to check source files copyright and LICENSE
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: 
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'cpplint' to check C / C++ code against the Google style
+-- Configured cpplint exclude dirs and/or files: 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/lzh/Desktop/originbot_ws/build/originbot_qrcode_detect
+[ 50%] [32mBuilding CXX object CMakeFiles/qr_decoder.dir/src/qr_decoder.cpp.o[0m
+[100%] [32m[1mLinking CXX executable qr_decoder[0m
+[100%] Built target qr_decoder
+-- Install configuration: ""
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/lib/originbot_qrcode_detect/qr_decoder
+-- Set runtime path of "/home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/lib/originbot_qrcode_detect/qr_decoder" to ""
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/ament_index/resource_index/package_run_dependencies/originbot_qrcode_detect
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/ament_index/resource_index/parent_prefix_path/originbot_qrcode_detect
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/originbot_qrcode_detect/environment/ament_prefix_path.sh
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/originbot_qrcode_detect/environment/ament_prefix_path.dsv
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/originbot_qrcode_detect/environment/path.sh
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/originbot_qrcode_detect/environment/path.dsv
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/originbot_qrcode_detect/local_setup.bash
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/originbot_qrcode_detect/local_setup.sh
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/originbot_qrcode_detect/local_setup.zsh
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/originbot_qrcode_detect/local_setup.dsv
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/originbot_qrcode_detect/package.dsv
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/ament_index/resource_index/packages/originbot_qrcode_detect
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/originbot_qrcode_detect/cmake/originbot_qrcode_detectConfig.cmake
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/originbot_qrcode_detect/cmake/originbot_qrcode_detectConfig-version.cmake
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/originbot_qrcode_detect/package.xml

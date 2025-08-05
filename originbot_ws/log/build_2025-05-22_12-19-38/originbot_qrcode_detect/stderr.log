@@ -1,0 +1,6 @@
+[31mCMake Error at CMakeLists.txt:37 (message):
+  Could not find zbar library.  Please install it using:
+
+      sudo apt install libzbar-dev
+
+[0m

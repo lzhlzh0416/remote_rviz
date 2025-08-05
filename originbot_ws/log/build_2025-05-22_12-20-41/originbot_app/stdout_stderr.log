@@ -1,0 +1,20 @@
+[35m[1mConsolidate compiler generated dependencies of target originbot_app[0m
+[100%] Built target originbot_app
+-- Install configuration: ""
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_app/lib/originbot_app/originbot_app
+-- Set runtime path of "/home/lzh/Desktop/originbot_ws/install/originbot_app/lib/originbot_app/originbot_app" to ""
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_app/share/ament_index/resource_index/package_run_dependencies/originbot_app
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_app/share/ament_index/resource_index/parent_prefix_path/originbot_app
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/environment/ament_prefix_path.sh
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/environment/ament_prefix_path.dsv
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/environment/path.sh
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/environment/path.dsv
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/local_setup.bash
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/local_setup.sh
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/local_setup.zsh
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/local_setup.dsv
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/package.dsv
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_app/share/ament_index/resource_index/packages/originbot_app
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/cmake/originbot_appConfig.cmake
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/cmake/originbot_appConfig-version.cmake
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/package.xml

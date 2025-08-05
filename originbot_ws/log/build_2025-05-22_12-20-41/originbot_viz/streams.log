@@ -1,0 +1,20 @@
+[0.992s] Invoking command in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_viz': PYTHONPATH=/home/lzh/Desktop/originbot_ws/build/originbot_viz/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lzh/Desktop/originbot_ws/install/originbot_viz/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/originbot_viz build --build-base /home/lzh/Desktop/originbot_ws/build/originbot_viz/build install --record /home/lzh/Desktop/originbot_ws/build/originbot_viz/install.log --single-version-externally-managed install_data
+[1.185s] running egg_info
+[1.186s] writing ../../../build/originbot_viz/originbot_viz.egg-info/PKG-INFO
+[1.186s] writing dependency_links to ../../../build/originbot_viz/originbot_viz.egg-info/dependency_links.txt
+[1.186s] writing entry points to ../../../build/originbot_viz/originbot_viz.egg-info/entry_points.txt
+[1.187s] writing requirements to ../../../build/originbot_viz/originbot_viz.egg-info/requires.txt
+[1.187s] writing top-level names to ../../../build/originbot_viz/originbot_viz.egg-info/top_level.txt
+[1.188s] reading manifest file '../../../build/originbot_viz/originbot_viz.egg-info/SOURCES.txt'
+[1.189s] writing manifest file '../../../build/originbot_viz/originbot_viz.egg-info/SOURCES.txt'
+[1.190s] running build
+[1.190s] running build_py
+[1.190s] running install
+[1.190s] running install_lib
+[1.192s] running install_data
+[1.192s] running install_egg_info
+[1.194s] removing '/home/lzh/Desktop/originbot_ws/install/originbot_viz/lib/python3.10/site-packages/originbot_viz-0.0.0-py3.10.egg-info' (and everything under it)
+[1.194s] Copying ../../../build/originbot_viz/originbot_viz.egg-info to /home/lzh/Desktop/originbot_ws/install/originbot_viz/lib/python3.10/site-packages/originbot_viz-0.0.0-py3.10.egg-info
+[1.195s] running install_scripts
+[1.210s] writing list of installed files to '/home/lzh/Desktop/originbot_ws/build/originbot_viz/install.log'
+[1.227s] Invoked command in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_viz' returned '0': PYTHONPATH=/home/lzh/Desktop/originbot_ws/build/originbot_viz/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lzh/Desktop/originbot_ws/install/originbot_viz/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/originbot_viz build --build-base /home/lzh/Desktop/originbot_ws/build/originbot_viz/build install --record /home/lzh/Desktop/originbot_ws/build/originbot_viz/install.log --single-version-externally-managed install_data

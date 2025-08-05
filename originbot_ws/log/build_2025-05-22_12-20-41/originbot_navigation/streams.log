@@ -1,0 +1,38 @@
+[1.161s] Invoking command in '/home/lzh/Desktop/originbot_ws/build/originbot_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lzh/Desktop/originbot_ws/build/originbot_navigation -- -j8 -l8
+[1.212s] Invoked command in '/home/lzh/Desktop/originbot_ws/build/originbot_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lzh/Desktop/originbot_ws/build/originbot_navigation -- -j8 -l8
+[1.212s] Invoking command in '/home/lzh/Desktop/originbot_ws/build/originbot_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/lzh/Desktop/originbot_ws/build/originbot_navigation
+[1.224s] -- Install configuration: ""
+[1.225s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/launch
+[1.225s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/launch/nav_bringup_gazebo.launch.py
+[1.225s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/launch/nav2_carto.py
+[1.225s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/launch/rtab_scan_gazebo.launch.py
+[1.225s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/launch/rtab_rgbd_gazebo.launch.py
+[1.225s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/launch/cartographer_gazebo.launch.py
+[1.225s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/param
+[1.225s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/param/originbot_nav2.yaml
+[1.225s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/maps
+[1.225s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/maps/my_map.yaml
+[1.226s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/maps/my_map.pgm
+[1.226s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/maps/cloister.yaml
+[1.226s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/maps/cloister.pgm
+[1.226s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/config
+[1.226s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/config/lds_2d.lua
+[1.226s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/rviz
+[1.226s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/rviz/slam.rviz
+[1.226s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/rviz/navigation.rviz
+[1.226s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/ament_index/resource_index/package_run_dependencies/originbot_navigation
+[1.226s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/ament_index/resource_index/parent_prefix_path/originbot_navigation
+[1.227s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/environment/ament_prefix_path.sh
+[1.227s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/environment/ament_prefix_path.dsv
+[1.227s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/environment/path.sh
+[1.227s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/environment/path.dsv
+[1.227s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/local_setup.bash
+[1.227s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/local_setup.sh
+[1.227s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/local_setup.zsh
+[1.228s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/local_setup.dsv
+[1.228s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/package.dsv
+[1.228s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/ament_index/resource_index/packages/originbot_navigation
+[1.228s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/cmake/originbot_navigationConfig.cmake
+[1.228s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/cmake/originbot_navigationConfig-version.cmake
+[1.228s] -- Up-to-date: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/package.xml
+[1.241s] Invoked command in '/home/lzh/Desktop/originbot_ws/build/originbot_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/lzh/Desktop/originbot_ws/build/originbot_navigation

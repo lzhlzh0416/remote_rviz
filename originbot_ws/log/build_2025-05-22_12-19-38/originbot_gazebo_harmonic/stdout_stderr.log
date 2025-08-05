@@ -1,0 +1,51 @@
+running egg_info
+creating ../../../build/originbot_gazebo_harmonic/originbot_gazebo_harmonic.egg-info
+writing ../../../build/originbot_gazebo_harmonic/originbot_gazebo_harmonic.egg-info/PKG-INFO
+writing dependency_links to ../../../build/originbot_gazebo_harmonic/originbot_gazebo_harmonic.egg-info/dependency_links.txt
+writing entry points to ../../../build/originbot_gazebo_harmonic/originbot_gazebo_harmonic.egg-info/entry_points.txt
+writing requirements to ../../../build/originbot_gazebo_harmonic/originbot_gazebo_harmonic.egg-info/requires.txt
+writing top-level names to ../../../build/originbot_gazebo_harmonic/originbot_gazebo_harmonic.egg-info/top_level.txt
+writing manifest file '../../../build/originbot_gazebo_harmonic/originbot_gazebo_harmonic.egg-info/SOURCES.txt'
+reading manifest file '../../../build/originbot_gazebo_harmonic/originbot_gazebo_harmonic.egg-info/SOURCES.txt'
+writing manifest file '../../../build/originbot_gazebo_harmonic/originbot_gazebo_harmonic.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/lzh/Desktop/originbot_ws/build/originbot_gazebo_harmonic/build
+creating /home/lzh/Desktop/originbot_ws/build/originbot_gazebo_harmonic/build/lib
+creating /home/lzh/Desktop/originbot_ws/build/originbot_gazebo_harmonic/build/lib/originbot_gazebo_harmonic
+copying originbot_gazebo_harmonic/__init__.py -> /home/lzh/Desktop/originbot_ws/build/originbot_gazebo_harmonic/build/lib/originbot_gazebo_harmonic
+running install
+running install_lib
+creating /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/lib/python3.10/site-packages/originbot_gazebo_harmonic
+copying /home/lzh/Desktop/originbot_ws/build/originbot_gazebo_harmonic/build/lib/originbot_gazebo_harmonic/__init__.py -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/lib/python3.10/site-packages/originbot_gazebo_harmonic
+byte-compiling /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/lib/python3.10/site-packages/originbot_gazebo_harmonic/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/ament_index
+creating /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/ament_index/resource_index
+creating /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/ament_index/resource_index/packages
+copying resource/originbot_gazebo_harmonic -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/ament_index/resource_index/packages
+copying package.xml -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic
+creating /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic/launch
+copying launch/load_originbot_into_line_follower_gazebo.launch.py -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic/launch
+copying launch/load_originbot_into_maze_gazebo.launch.py -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic/launch
+copying launch/load_originbot_into_gazebo.launch.py -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic/launch
+creating /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic/urdf
+copying urdf/originbot_with_rgbd_gazebo.xacro -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic/urdf
+copying urdf/originbot_gazebo.xacro -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic/urdf
+copying urdf/rgbd_gazebo.xacro -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic/urdf
+copying urdf/camera_gazebo.xacro -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic/urdf
+copying urdf/base_gazebo.xacro -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic/urdf
+copying urdf/lidar_gazebo.xacro -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic/urdf
+creating /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic/urdf/sensors
+creating /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic/worlds
+copying worlds/depot.sdf -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic/worlds
+copying worlds/line_follower.sdf -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic/worlds
+copying worlds/empty.sdf -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic/worlds
+copying worlds/maze.sdf -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic/worlds
+creating /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic/rviz
+creating /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic/config
+copying config/ros_gz_bridge_originbot.yaml -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic/config
+running install_egg_info
+Copying ../../../build/originbot_gazebo_harmonic/originbot_gazebo_harmonic.egg-info to /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/lib/python3.10/site-packages/originbot_gazebo_harmonic-0.0.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/home/lzh/Desktop/originbot_ws/build/originbot_gazebo_harmonic/install.log'

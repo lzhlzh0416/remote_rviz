@@ -1,0 +1,64 @@
+[1.309s] Invoking command in '/home/lzh/Desktop/originbot_ws/build/originbot_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_navigation -DCMAKE_INSTALL_PREFIX=/home/lzh/Desktop/originbot_ws/install/originbot_navigation
+[1.380s] -- The C compiler identification is GNU 11.4.0
+[1.518s] -- The CXX compiler identification is GNU 11.4.0
+[1.532s] -- Detecting C compiler ABI info
+[1.619s] -- Detecting C compiler ABI info - done
+[1.624s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.624s] -- Detecting C compile features
+[1.625s] -- Detecting C compile features - done
+[1.627s] -- Detecting CXX compiler ABI info
+[1.743s] -- Detecting CXX compiler ABI info - done
+[1.748s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.748s] -- Detecting CXX compile features
+[1.748s] -- Detecting CXX compile features - done
+[1.751s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.930s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.080s] -- Found nav2_bringup: 1.1.18 (/opt/ros/humble/share/nav2_bringup/cmake)
+[2.082s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.202s] -- Added test 'copyright' to check source files copyright and LICENSE
+[2.208s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.210s] -- Added test 'lint_cmake' to check CMake code style
+[2.211s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.213s] -- Added test 'xmllint' to check XML markup files
+[2.219s] -- Configuring done
+[2.219s] -- Generating done
+[2.222s] -- Build files have been written to: /home/lzh/Desktop/originbot_ws/build/originbot_navigation
+[2.230s] Invoked command in '/home/lzh/Desktop/originbot_ws/build/originbot_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_navigation -DCMAKE_INSTALL_PREFIX=/home/lzh/Desktop/originbot_ws/install/originbot_navigation
+[2.231s] Invoking command in '/home/lzh/Desktop/originbot_ws/build/originbot_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lzh/Desktop/originbot_ws/build/originbot_navigation -- -j8 -l8
+[2.319s] Invoked command in '/home/lzh/Desktop/originbot_ws/build/originbot_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lzh/Desktop/originbot_ws/build/originbot_navigation -- -j8 -l8
+[2.335s] Invoking command in '/home/lzh/Desktop/originbot_ws/build/originbot_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/lzh/Desktop/originbot_ws/build/originbot_navigation
+[2.393s] -- Install configuration: ""
+[2.394s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/launch
+[2.395s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/launch/nav_bringup_gazebo.launch.py
+[2.395s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/launch/nav2_carto.py
+[2.395s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/launch/rtab_scan_gazebo.launch.py
+[2.395s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/launch/rtab_rgbd_gazebo.launch.py
+[2.395s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/launch/cartographer_gazebo.launch.py
+[2.395s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/param
+[2.395s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/param/originbot_nav2.yaml
+[2.395s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/maps
+[2.395s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/maps/my_map.yaml
+[2.395s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/maps/my_map.pgm
+[2.395s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/maps/cloister.yaml
+[2.395s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/maps/cloister.pgm
+[2.395s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/config
+[2.395s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/config/lds_2d.lua
+[2.395s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/rviz
+[2.395s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/rviz/slam.rviz
+[2.396s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/rviz/navigation.rviz
+[2.396s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/ament_index/resource_index/package_run_dependencies/originbot_navigation
+[2.396s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/ament_index/resource_index/parent_prefix_path/originbot_navigation
+[2.396s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/environment/ament_prefix_path.sh
+[2.396s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/environment/ament_prefix_path.dsv
+[2.396s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/environment/path.sh
+[2.396s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/environment/path.dsv
+[2.396s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/local_setup.bash
+[2.396s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/local_setup.sh
+[2.396s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/local_setup.zsh
+[2.396s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/local_setup.dsv
+[2.397s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/package.dsv
+[2.397s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/ament_index/resource_index/packages/originbot_navigation
+[2.397s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/cmake/originbot_navigationConfig.cmake
+[2.397s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/cmake/originbot_navigationConfig-version.cmake
+[2.397s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/package.xml
+[2.432s] Invoked command in '/home/lzh/Desktop/originbot_ws/build/originbot_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/lzh/Desktop/originbot_ws/build/originbot_navigation

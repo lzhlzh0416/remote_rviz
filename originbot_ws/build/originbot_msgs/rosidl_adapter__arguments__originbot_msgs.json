@@ -1,0 +1,9 @@
+{
+  "package_name": "originbot_msgs",
+  "non_idl_tuples": [
+    "/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_msgs:msg/OriginbotStatus.msg",
+    "/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_msgs:srv/OriginbotBuzzer.srv",
+    "/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_msgs:srv/OriginbotLed.srv",
+    "/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_msgs:srv/OriginbotPID.srv"
+  ]
+}

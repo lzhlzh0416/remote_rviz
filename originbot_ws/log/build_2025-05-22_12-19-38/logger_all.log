@@ -1,0 +1,665 @@
+[0.360s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.360s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7fd2c6250a30>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7fd2c62505e0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7fd2c62505e0>>)
+[0.662s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.663s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.663s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.663s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.663s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.663s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.663s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/lzh/Desktop/originbot_ws'
+[0.663s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.663s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.663s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.663s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.663s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.663s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.663s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.663s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.663s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.676s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.676s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.676s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.676s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.676s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.676s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.676s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.676s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.677s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.677s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.677s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.677s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.677s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.677s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.677s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.677s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.677s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.677s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.677s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.677s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.677s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.677s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.677s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.677s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.677s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.677s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.677s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.677s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.677s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop) by extensions ['ignore', 'ignore_ament_install']
+[0.678s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop) by extension 'ignore'
+[0.678s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop) by extension 'ignore_ament_install'
+[0.678s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop) by extensions ['colcon_pkg']
+[0.678s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop) by extension 'colcon_pkg'
+[0.678s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop) by extensions ['colcon_meta']
+[0.678s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop) by extension 'colcon_meta'
+[0.678s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop) by extensions ['ros']
+[0.678s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop) by extension 'ros'
+[0.678s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop) by extensions ['cmake', 'python']
+[0.678s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop) by extension 'cmake'
+[0.678s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop) by extension 'python'
+[0.678s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop) by extensions ['python_setup_py']
+[0.678s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop) by extension 'python_setup_py'
+[0.678s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/images) by extensions ['ignore', 'ignore_ament_install']
+[0.678s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/images) by extension 'ignore'
+[0.678s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/images) by extension 'ignore_ament_install'
+[0.678s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/images) by extensions ['colcon_pkg']
+[0.678s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/images) by extension 'colcon_pkg'
+[0.678s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/images) by extensions ['colcon_meta']
+[0.678s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/images) by extension 'colcon_meta'
+[0.678s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/images) by extensions ['ros']
+[0.678s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/images) by extension 'ros'
+[0.678s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/images) by extensions ['cmake', 'python']
+[0.678s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/images) by extension 'cmake'
+[0.678s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/images) by extension 'python'
+[0.679s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/images) by extensions ['python_setup_py']
+[0.679s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/images) by extension 'python_setup_py'
+[0.679s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/manuals) by extensions ['ignore', 'ignore_ament_install']
+[0.679s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/manuals) by extension 'ignore'
+[0.679s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/manuals) by extension 'ignore_ament_install'
+[0.679s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/manuals) by extensions ['colcon_pkg']
+[0.679s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/manuals) by extension 'colcon_pkg'
+[0.679s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/manuals) by extensions ['colcon_meta']
+[0.679s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/manuals) by extension 'colcon_meta'
+[0.679s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/manuals) by extensions ['ros']
+[0.679s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/manuals) by extension 'ros'
+[0.679s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/manuals) by extensions ['cmake', 'python']
+[0.679s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/manuals) by extension 'cmake'
+[0.679s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/manuals) by extension 'python'
+[0.679s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/manuals) by extensions ['python_setup_py']
+[0.679s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/manuals) by extension 'python_setup_py'
+[0.679s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_app) by extensions ['ignore', 'ignore_ament_install']
+[0.679s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_app) by extension 'ignore'
+[0.679s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_app) by extension 'ignore_ament_install'
+[0.679s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_app) by extensions ['colcon_pkg']
+[0.679s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_app) by extension 'colcon_pkg'
+[0.679s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_app) by extensions ['colcon_meta']
+[0.679s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_app) by extension 'colcon_meta'
+[0.679s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_app) by extensions ['ros']
+[0.679s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_app) by extension 'ros'
+[0.683s] DEBUG:colcon.colcon_core.package_identification:Package 'src/originbot_desktop/originbot_app' with type 'ros.ament_cmake' and name 'originbot_app'
+[0.683s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning) by extensions ['ignore', 'ignore_ament_install']
+[0.683s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning) by extension 'ignore'
+[0.683s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning) by extension 'ignore_ament_install'
+[0.683s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning) by extensions ['colcon_pkg']
+[0.683s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning) by extension 'colcon_pkg'
+[0.683s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning) by extensions ['colcon_meta']
+[0.683s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning) by extension 'colcon_meta'
+[0.683s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning) by extensions ['ros']
+[0.683s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning) by extension 'ros'
+[0.683s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning) by extensions ['cmake', 'python']
+[0.683s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning) by extension 'cmake'
+[0.683s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning) by extension 'python'
+[0.683s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning) by extensions ['python_setup_py']
+[0.683s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning) by extension 'python_setup_py'
+[0.683s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/10_model_convert) by extensions ['ignore', 'ignore_ament_install']
+[0.684s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/10_model_convert) by extension 'ignore'
+[0.684s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/10_model_convert) by extension 'ignore_ament_install'
+[0.684s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/10_model_convert) by extensions ['colcon_pkg']
+[0.684s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/10_model_convert) by extension 'colcon_pkg'
+[0.684s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/10_model_convert) by extensions ['colcon_meta']
+[0.684s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/10_model_convert) by extension 'colcon_meta'
+[0.684s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/10_model_convert) by extensions ['ros']
+[0.684s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/10_model_convert) by extension 'ros'
+[0.684s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/10_model_convert) by extensions ['cmake', 'python']
+[0.684s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/10_model_convert) by extension 'cmake'
+[0.684s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/10_model_convert) by extension 'python'
+[0.684s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/10_model_convert) by extensions ['python_setup_py']
+[0.684s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/10_model_convert) by extension 'python_setup_py'
+[0.684s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/10_model_convert/mapper) by extensions ['ignore', 'ignore_ament_install']
+[0.684s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/10_model_convert/mapper) by extension 'ignore'
+[0.684s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/10_model_convert/mapper) by extension 'ignore_ament_install'
+[0.684s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/10_model_convert/mapper) by extensions ['colcon_pkg']
+[0.684s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/10_model_convert/mapper) by extension 'colcon_pkg'
+[0.684s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/10_model_convert/mapper) by extensions ['colcon_meta']
+[0.684s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/10_model_convert/mapper) by extension 'colcon_meta'
+[0.684s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/10_model_convert/mapper) by extensions ['ros']
+[0.684s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/10_model_convert/mapper) by extension 'ros'
+[0.684s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/10_model_convert/mapper) by extensions ['cmake', 'python']
+[0.684s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/10_model_convert/mapper) by extension 'cmake'
+[0.684s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/10_model_convert/mapper) by extension 'python'
+[0.685s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/10_model_convert/mapper) by extensions ['python_setup_py']
+[0.685s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/10_model_convert/mapper) by extension 'python_setup_py'
+[0.685s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/line_follower_model) by extensions ['ignore', 'ignore_ament_install']
+[0.685s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/line_follower_model) by extension 'ignore'
+[0.685s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/line_follower_model) by extension 'ignore_ament_install'
+[0.685s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/line_follower_model) by extensions ['colcon_pkg']
+[0.685s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/line_follower_model) by extension 'colcon_pkg'
+[0.685s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/line_follower_model) by extensions ['colcon_meta']
+[0.685s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/line_follower_model) by extension 'colcon_meta'
+[0.685s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/line_follower_model) by extensions ['ros']
+[0.685s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_deeplearning/line_follower_model) by extension 'ros'
+[0.685s] DEBUG:colcon.colcon_core.package_identification:Package 'src/originbot_desktop/originbot_deeplearning/line_follower_model' with type 'ros.ament_python' and name 'line_follower_model'
+[0.685s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_demo) by extensions ['ignore', 'ignore_ament_install']
+[0.686s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_demo) by extension 'ignore'
+[0.686s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_demo) by extension 'ignore_ament_install'
+[0.686s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_demo) by extensions ['colcon_pkg']
+[0.686s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_demo) by extension 'colcon_pkg'
+[0.686s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_demo) by extensions ['colcon_meta']
+[0.686s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_demo) by extension 'colcon_meta'
+[0.686s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_demo) by extensions ['ros']
+[0.686s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_demo) by extension 'ros'
+[0.686s] DEBUG:colcon.colcon_core.package_identification:Package 'src/originbot_desktop/originbot_demo' with type 'ros.ament_python' and name 'originbot_demo'
+[0.686s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_description) by extensions ['ignore', 'ignore_ament_install']
+[0.686s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_description) by extension 'ignore'
+[0.686s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_description) by extension 'ignore_ament_install'
+[0.687s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_description) by extensions ['colcon_pkg']
+[0.687s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_description) by extension 'colcon_pkg'
+[0.687s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_description) by extensions ['colcon_meta']
+[0.687s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_description) by extension 'colcon_meta'
+[0.687s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_description) by extensions ['ros']
+[0.687s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_description) by extension 'ros'
+[0.687s] DEBUG:colcon.colcon_core.package_identification:Package 'src/originbot_desktop/originbot_description' with type 'ros.ament_python' and name 'originbot_description'
+[0.687s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[0.687s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_gazebo) by extension 'ignore'
+[0.687s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_gazebo) by extension 'ignore_ament_install'
+[0.687s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_gazebo) by extensions ['colcon_pkg']
+[0.687s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_gazebo) by extension 'colcon_pkg'
+[0.687s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_gazebo) by extensions ['colcon_meta']
+[0.687s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_gazebo) by extension 'colcon_meta'
+[0.687s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_gazebo) by extensions ['ros']
+[0.687s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_gazebo) by extension 'ros'
+[0.688s] DEBUG:colcon.colcon_core.package_identification:Package 'src/originbot_desktop/originbot_gazebo' with type 'ros.ament_python' and name 'originbot_gazebo'
+[0.688s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_gazebo_fortress) by extensions ['ignore', 'ignore_ament_install']
+[0.688s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_gazebo_fortress) by extension 'ignore'
+[0.688s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_gazebo_fortress) by extension 'ignore_ament_install'
+[0.688s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_gazebo_fortress) by extensions ['colcon_pkg']
+[0.688s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_gazebo_fortress) by extension 'colcon_pkg'
+[0.688s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_gazebo_fortress) by extensions ['colcon_meta']
+[0.688s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_gazebo_fortress) by extension 'colcon_meta'
+[0.688s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_gazebo_fortress) by extensions ['ros']
+[0.688s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_gazebo_fortress) by extension 'ros'
+[0.688s] DEBUG:colcon.colcon_core.package_identification:Package 'src/originbot_desktop/originbot_gazebo_fortress' with type 'ros.ament_python' and name 'originbot_gazebo_fortress'
+[0.689s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_gazebo_harmonic) by extensions ['ignore', 'ignore_ament_install']
+[0.689s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_gazebo_harmonic) by extension 'ignore'
+[0.689s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_gazebo_harmonic) by extension 'ignore_ament_install'
+[0.689s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_gazebo_harmonic) by extensions ['colcon_pkg']
+[0.689s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_gazebo_harmonic) by extension 'colcon_pkg'
+[0.689s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_gazebo_harmonic) by extensions ['colcon_meta']
+[0.689s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_gazebo_harmonic) by extension 'colcon_meta'
+[0.689s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_gazebo_harmonic) by extensions ['ros']
+[0.689s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_gazebo_harmonic) by extension 'ros'
+[0.690s] DEBUG:colcon.colcon_core.package_identification:Package 'src/originbot_desktop/originbot_gazebo_harmonic' with type 'ros.ament_python' and name 'originbot_gazebo_harmonic'
+[0.690s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.690s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_msgs) by extension 'ignore'
+[0.690s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_msgs) by extension 'ignore_ament_install'
+[0.690s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_msgs) by extensions ['colcon_pkg']
+[0.690s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_msgs) by extension 'colcon_pkg'
+[0.690s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_msgs) by extensions ['colcon_meta']
+[0.690s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_msgs) by extension 'colcon_meta'
+[0.690s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_msgs) by extensions ['ros']
+[0.690s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_msgs) by extension 'ros'
+[0.691s] DEBUG:colcon.colcon_core.package_identification:Package 'src/originbot_desktop/originbot_msgs' with type 'ros.ament_cmake' and name 'originbot_msgs'
+[0.691s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_navigation) by extensions ['ignore', 'ignore_ament_install']
+[0.691s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_navigation) by extension 'ignore'
+[0.691s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_navigation) by extension 'ignore_ament_install'
+[0.691s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_navigation) by extensions ['colcon_pkg']
+[0.691s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_navigation) by extension 'colcon_pkg'
+[0.691s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_navigation) by extensions ['colcon_meta']
+[0.691s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_navigation) by extension 'colcon_meta'
+[0.691s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_navigation) by extensions ['ros']
+[0.691s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_navigation) by extension 'ros'
+[0.692s] DEBUG:colcon.colcon_core.package_identification:Package 'src/originbot_desktop/originbot_navigation' with type 'ros.ament_cmake' and name 'originbot_navigation'
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_qrcode_detect) by extensions ['ignore', 'ignore_ament_install']
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_qrcode_detect) by extension 'ignore'
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_qrcode_detect) by extension 'ignore_ament_install'
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_qrcode_detect) by extensions ['colcon_pkg']
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_qrcode_detect) by extension 'colcon_pkg'
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_qrcode_detect) by extensions ['colcon_meta']
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_qrcode_detect) by extension 'colcon_meta'
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_qrcode_detect) by extensions ['ros']
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_qrcode_detect) by extension 'ros'
+[0.692s] DEBUG:colcon.colcon_core.package_identification:Package 'src/originbot_desktop/originbot_qrcode_detect' with type 'ros.ament_cmake' and name 'originbot_qrcode_detect'
+[0.692s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_send_goal) by extensions ['ignore', 'ignore_ament_install']
+[0.693s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_send_goal) by extension 'ignore'
+[0.693s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_send_goal) by extension 'ignore_ament_install'
+[0.693s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_send_goal) by extensions ['colcon_pkg']
+[0.693s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_send_goal) by extension 'colcon_pkg'
+[0.693s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_send_goal) by extensions ['colcon_meta']
+[0.693s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_send_goal) by extension 'colcon_meta'
+[0.693s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_send_goal) by extensions ['ros']
+[0.693s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_send_goal) by extension 'ros'
+[0.693s] DEBUG:colcon.colcon_core.package_identification:Package 'src/originbot_desktop/originbot_send_goal' with type 'ros.ament_cmake' and name 'originbot_send_goal'
+[0.693s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_viz) by extensions ['ignore', 'ignore_ament_install']
+[0.693s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_viz) by extension 'ignore'
+[0.693s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_viz) by extension 'ignore_ament_install'
+[0.693s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_viz) by extensions ['colcon_pkg']
+[0.693s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_viz) by extension 'colcon_pkg'
+[0.693s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_viz) by extensions ['colcon_meta']
+[0.693s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_viz) by extension 'colcon_meta'
+[0.693s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_viz) by extensions ['ros']
+[0.693s] Level 1:colcon.colcon_core.package_identification:_identify(src/originbot_desktop/originbot_viz) by extension 'ros'
+[0.694s] DEBUG:colcon.colcon_core.package_identification:Package 'src/originbot_desktop/originbot_viz' with type 'ros.ament_python' and name 'originbot_viz'
+[0.694s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.694s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.694s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.694s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.694s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.732s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.732s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.737s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 8 installed packages in /home/lzh/ros2_nav/rplidar_ws/install
+[0.739s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 415 installed packages in /opt/ros/humble
+[0.740s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'line_follower_model' build argument 'cmake_args' from command line to 'None'
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'line_follower_model' build argument 'cmake_target' from command line to 'None'
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'line_follower_model' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'line_follower_model' build argument 'cmake_clean_cache' from command line to 'False'
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'line_follower_model' build argument 'cmake_clean_first' from command line to 'False'
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'line_follower_model' build argument 'cmake_force_configure' from command line to 'False'
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'line_follower_model' build argument 'ament_cmake_args' from command line to 'None'
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'line_follower_model' build argument 'catkin_cmake_args' from command line to 'None'
+[0.787s] Level 5:colcon.colcon_core.verb:set package 'line_follower_model' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.788s] DEBUG:colcon.colcon_core.verb:Building package 'line_follower_model' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lzh/Desktop/originbot_ws/build/line_follower_model', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lzh/Desktop/originbot_ws/install/line_follower_model', 'merge_install': False, 'path': '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_deeplearning/line_follower_model', 'symlink_install': False, 'test_result_base': None}
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'originbot_app' build argument 'cmake_args' from command line to 'None'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'originbot_app' build argument 'cmake_target' from command line to 'None'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'originbot_app' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'originbot_app' build argument 'cmake_clean_cache' from command line to 'False'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'originbot_app' build argument 'cmake_clean_first' from command line to 'False'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'originbot_app' build argument 'cmake_force_configure' from command line to 'False'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'originbot_app' build argument 'ament_cmake_args' from command line to 'None'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'originbot_app' build argument 'catkin_cmake_args' from command line to 'None'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'originbot_app' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.788s] DEBUG:colcon.colcon_core.verb:Building package 'originbot_app' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lzh/Desktop/originbot_ws/build/originbot_app', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lzh/Desktop/originbot_ws/install/originbot_app', 'merge_install': False, 'path': '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_app', 'symlink_install': False, 'test_result_base': None}
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'originbot_description' build argument 'cmake_args' from command line to 'None'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'originbot_description' build argument 'cmake_target' from command line to 'None'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'originbot_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'originbot_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'originbot_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'originbot_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'originbot_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'originbot_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'originbot_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.788s] DEBUG:colcon.colcon_core.verb:Building package 'originbot_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lzh/Desktop/originbot_ws/build/originbot_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lzh/Desktop/originbot_ws/install/originbot_description', 'merge_install': False, 'path': '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_description', 'symlink_install': False, 'test_result_base': None}
+[0.788s] Level 5:colcon.colcon_core.verb:set package 'originbot_gazebo' build argument 'cmake_args' from command line to 'None'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'originbot_gazebo' build argument 'cmake_target' from command line to 'None'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'originbot_gazebo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'originbot_gazebo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'originbot_gazebo' build argument 'cmake_clean_first' from command line to 'False'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'originbot_gazebo' build argument 'cmake_force_configure' from command line to 'False'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'originbot_gazebo' build argument 'ament_cmake_args' from command line to 'None'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'originbot_gazebo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'originbot_gazebo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.789s] DEBUG:colcon.colcon_core.verb:Building package 'originbot_gazebo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lzh/Desktop/originbot_ws/build/originbot_gazebo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo', 'merge_install': False, 'path': '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_gazebo', 'symlink_install': False, 'test_result_base': None}
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'originbot_gazebo_fortress' build argument 'cmake_args' from command line to 'None'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'originbot_gazebo_fortress' build argument 'cmake_target' from command line to 'None'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'originbot_gazebo_fortress' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'originbot_gazebo_fortress' build argument 'cmake_clean_cache' from command line to 'False'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'originbot_gazebo_fortress' build argument 'cmake_clean_first' from command line to 'False'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'originbot_gazebo_fortress' build argument 'cmake_force_configure' from command line to 'False'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'originbot_gazebo_fortress' build argument 'ament_cmake_args' from command line to 'None'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'originbot_gazebo_fortress' build argument 'catkin_cmake_args' from command line to 'None'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'originbot_gazebo_fortress' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.789s] DEBUG:colcon.colcon_core.verb:Building package 'originbot_gazebo_fortress' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lzh/Desktop/originbot_ws/build/originbot_gazebo_fortress', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress', 'merge_install': False, 'path': '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_gazebo_fortress', 'symlink_install': False, 'test_result_base': None}
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'originbot_gazebo_harmonic' build argument 'cmake_args' from command line to 'None'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'originbot_gazebo_harmonic' build argument 'cmake_target' from command line to 'None'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'originbot_gazebo_harmonic' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'originbot_gazebo_harmonic' build argument 'cmake_clean_cache' from command line to 'False'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'originbot_gazebo_harmonic' build argument 'cmake_clean_first' from command line to 'False'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'originbot_gazebo_harmonic' build argument 'cmake_force_configure' from command line to 'False'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'originbot_gazebo_harmonic' build argument 'ament_cmake_args' from command line to 'None'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'originbot_gazebo_harmonic' build argument 'catkin_cmake_args' from command line to 'None'
+[0.789s] Level 5:colcon.colcon_core.verb:set package 'originbot_gazebo_harmonic' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.789s] DEBUG:colcon.colcon_core.verb:Building package 'originbot_gazebo_harmonic' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lzh/Desktop/originbot_ws/build/originbot_gazebo_harmonic', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic', 'merge_install': False, 'path': '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_gazebo_harmonic', 'symlink_install': False, 'test_result_base': None}
+[0.790s] Level 5:colcon.colcon_core.verb:set package 'originbot_msgs' build argument 'cmake_args' from command line to 'None'
+[0.790s] Level 5:colcon.colcon_core.verb:set package 'originbot_msgs' build argument 'cmake_target' from command line to 'None'
+[0.790s] Level 5:colcon.colcon_core.verb:set package 'originbot_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.790s] Level 5:colcon.colcon_core.verb:set package 'originbot_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.790s] Level 5:colcon.colcon_core.verb:set package 'originbot_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.790s] Level 5:colcon.colcon_core.verb:set package 'originbot_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.790s] Level 5:colcon.colcon_core.verb:set package 'originbot_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.790s] Level 5:colcon.colcon_core.verb:set package 'originbot_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.790s] Level 5:colcon.colcon_core.verb:set package 'originbot_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.790s] DEBUG:colcon.colcon_core.verb:Building package 'originbot_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lzh/Desktop/originbot_ws/build/originbot_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lzh/Desktop/originbot_ws/install/originbot_msgs', 'merge_install': False, 'path': '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.790s] Level 5:colcon.colcon_core.verb:set package 'originbot_navigation' build argument 'cmake_args' from command line to 'None'
+[0.790s] Level 5:colcon.colcon_core.verb:set package 'originbot_navigation' build argument 'cmake_target' from command line to 'None'
+[0.790s] Level 5:colcon.colcon_core.verb:set package 'originbot_navigation' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.790s] Level 5:colcon.colcon_core.verb:set package 'originbot_navigation' build argument 'cmake_clean_cache' from command line to 'False'
+[0.790s] Level 5:colcon.colcon_core.verb:set package 'originbot_navigation' build argument 'cmake_clean_first' from command line to 'False'
+[0.790s] Level 5:colcon.colcon_core.verb:set package 'originbot_navigation' build argument 'cmake_force_configure' from command line to 'False'
+[0.790s] Level 5:colcon.colcon_core.verb:set package 'originbot_navigation' build argument 'ament_cmake_args' from command line to 'None'
+[0.790s] Level 5:colcon.colcon_core.verb:set package 'originbot_navigation' build argument 'catkin_cmake_args' from command line to 'None'
+[0.790s] Level 5:colcon.colcon_core.verb:set package 'originbot_navigation' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.790s] DEBUG:colcon.colcon_core.verb:Building package 'originbot_navigation' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lzh/Desktop/originbot_ws/build/originbot_navigation', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lzh/Desktop/originbot_ws/install/originbot_navigation', 'merge_install': False, 'path': '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_navigation', 'symlink_install': False, 'test_result_base': None}
+[0.790s] Level 5:colcon.colcon_core.verb:set package 'originbot_qrcode_detect' build argument 'cmake_args' from command line to 'None'
+[0.790s] Level 5:colcon.colcon_core.verb:set package 'originbot_qrcode_detect' build argument 'cmake_target' from command line to 'None'
+[0.790s] Level 5:colcon.colcon_core.verb:set package 'originbot_qrcode_detect' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.790s] Level 5:colcon.colcon_core.verb:set package 'originbot_qrcode_detect' build argument 'cmake_clean_cache' from command line to 'False'
+[0.790s] Level 5:colcon.colcon_core.verb:set package 'originbot_qrcode_detect' build argument 'cmake_clean_first' from command line to 'False'
+[0.790s] Level 5:colcon.colcon_core.verb:set package 'originbot_qrcode_detect' build argument 'cmake_force_configure' from command line to 'False'
+[0.790s] Level 5:colcon.colcon_core.verb:set package 'originbot_qrcode_detect' build argument 'ament_cmake_args' from command line to 'None'
+[0.790s] Level 5:colcon.colcon_core.verb:set package 'originbot_qrcode_detect' build argument 'catkin_cmake_args' from command line to 'None'
+[0.790s] Level 5:colcon.colcon_core.verb:set package 'originbot_qrcode_detect' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.790s] DEBUG:colcon.colcon_core.verb:Building package 'originbot_qrcode_detect' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lzh/Desktop/originbot_ws/build/originbot_qrcode_detect', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect', 'merge_install': False, 'path': '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_qrcode_detect', 'symlink_install': False, 'test_result_base': None}
+[0.791s] Level 5:colcon.colcon_core.verb:set package 'originbot_send_goal' build argument 'cmake_args' from command line to 'None'
+[0.791s] Level 5:colcon.colcon_core.verb:set package 'originbot_send_goal' build argument 'cmake_target' from command line to 'None'
+[0.791s] Level 5:colcon.colcon_core.verb:set package 'originbot_send_goal' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.791s] Level 5:colcon.colcon_core.verb:set package 'originbot_send_goal' build argument 'cmake_clean_cache' from command line to 'False'
+[0.791s] Level 5:colcon.colcon_core.verb:set package 'originbot_send_goal' build argument 'cmake_clean_first' from command line to 'False'
+[0.791s] Level 5:colcon.colcon_core.verb:set package 'originbot_send_goal' build argument 'cmake_force_configure' from command line to 'False'
+[0.791s] Level 5:colcon.colcon_core.verb:set package 'originbot_send_goal' build argument 'ament_cmake_args' from command line to 'None'
+[0.791s] Level 5:colcon.colcon_core.verb:set package 'originbot_send_goal' build argument 'catkin_cmake_args' from command line to 'None'
+[0.791s] Level 5:colcon.colcon_core.verb:set package 'originbot_send_goal' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.791s] DEBUG:colcon.colcon_core.verb:Building package 'originbot_send_goal' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lzh/Desktop/originbot_ws/build/originbot_send_goal', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lzh/Desktop/originbot_ws/install/originbot_send_goal', 'merge_install': False, 'path': '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_send_goal', 'symlink_install': False, 'test_result_base': None}
+[0.791s] Level 5:colcon.colcon_core.verb:set package 'originbot_viz' build argument 'cmake_args' from command line to 'None'
+[0.791s] Level 5:colcon.colcon_core.verb:set package 'originbot_viz' build argument 'cmake_target' from command line to 'None'
+[0.791s] Level 5:colcon.colcon_core.verb:set package 'originbot_viz' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.791s] Level 5:colcon.colcon_core.verb:set package 'originbot_viz' build argument 'cmake_clean_cache' from command line to 'False'
+[0.791s] Level 5:colcon.colcon_core.verb:set package 'originbot_viz' build argument 'cmake_clean_first' from command line to 'False'
+[0.791s] Level 5:colcon.colcon_core.verb:set package 'originbot_viz' build argument 'cmake_force_configure' from command line to 'False'
+[0.791s] Level 5:colcon.colcon_core.verb:set package 'originbot_viz' build argument 'ament_cmake_args' from command line to 'None'
+[0.791s] Level 5:colcon.colcon_core.verb:set package 'originbot_viz' build argument 'catkin_cmake_args' from command line to 'None'
+[0.791s] Level 5:colcon.colcon_core.verb:set package 'originbot_viz' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.791s] DEBUG:colcon.colcon_core.verb:Building package 'originbot_viz' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lzh/Desktop/originbot_ws/build/originbot_viz', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lzh/Desktop/originbot_ws/install/originbot_viz', 'merge_install': False, 'path': '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_viz', 'symlink_install': False, 'test_result_base': None}
+[0.791s] Level 5:colcon.colcon_core.verb:set package 'originbot_demo' build argument 'cmake_args' from command line to 'None'
+[0.791s] Level 5:colcon.colcon_core.verb:set package 'originbot_demo' build argument 'cmake_target' from command line to 'None'
+[0.791s] Level 5:colcon.colcon_core.verb:set package 'originbot_demo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.791s] Level 5:colcon.colcon_core.verb:set package 'originbot_demo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.792s] Level 5:colcon.colcon_core.verb:set package 'originbot_demo' build argument 'cmake_clean_first' from command line to 'False'
+[0.792s] Level 5:colcon.colcon_core.verb:set package 'originbot_demo' build argument 'cmake_force_configure' from command line to 'False'
+[0.792s] Level 5:colcon.colcon_core.verb:set package 'originbot_demo' build argument 'ament_cmake_args' from command line to 'None'
+[0.792s] Level 5:colcon.colcon_core.verb:set package 'originbot_demo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.792s] Level 5:colcon.colcon_core.verb:set package 'originbot_demo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.792s] DEBUG:colcon.colcon_core.verb:Building package 'originbot_demo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lzh/Desktop/originbot_ws/build/originbot_demo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lzh/Desktop/originbot_ws/install/originbot_demo', 'merge_install': False, 'path': '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_demo', 'symlink_install': False, 'test_result_base': None}
+[0.792s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.793s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.793s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_msgs' with build type 'ament_cmake'
+[0.793s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_msgs'
+[0.800s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.800s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.800s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.805s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_deeplearning/line_follower_model' with build type 'ament_python'
+[0.805s] Level 1:colcon.colcon_core.shell:create_environment_hook('line_follower_model', 'ament_prefix_path')
+[0.806s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzh/Desktop/originbot_ws/install/line_follower_model/share/line_follower_model/hook/ament_prefix_path.ps1'
+[0.807s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lzh/Desktop/originbot_ws/install/line_follower_model/share/line_follower_model/hook/ament_prefix_path.dsv'
+[0.808s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzh/Desktop/originbot_ws/install/line_follower_model/share/line_follower_model/hook/ament_prefix_path.sh'
+[0.809s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.809s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.812s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_app' with build type 'ament_cmake'
+[0.813s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_app'
+[0.813s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.813s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.816s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_description' with build type 'ament_python'
+[0.816s] Level 1:colcon.colcon_core.shell:create_environment_hook('originbot_description', 'ament_prefix_path')
+[0.817s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzh/Desktop/originbot_ws/install/originbot_description/share/originbot_description/hook/ament_prefix_path.ps1'
+[0.817s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lzh/Desktop/originbot_ws/install/originbot_description/share/originbot_description/hook/ament_prefix_path.dsv'
+[0.818s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzh/Desktop/originbot_ws/install/originbot_description/share/originbot_description/hook/ament_prefix_path.sh'
+[0.818s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.818s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.822s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_gazebo' with build type 'ament_python'
+[0.822s] Level 1:colcon.colcon_core.shell:create_environment_hook('originbot_gazebo', 'ament_prefix_path')
+[0.822s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo/share/originbot_gazebo/hook/ament_prefix_path.ps1'
+[0.823s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo/share/originbot_gazebo/hook/ament_prefix_path.dsv'
+[0.823s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo/share/originbot_gazebo/hook/ament_prefix_path.sh'
+[0.823s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.823s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.827s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_gazebo_fortress' with build type 'ament_python'
+[0.827s] Level 1:colcon.colcon_core.shell:create_environment_hook('originbot_gazebo_fortress', 'ament_prefix_path')
+[0.828s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/originbot_gazebo_fortress/hook/ament_prefix_path.ps1'
+[0.828s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/originbot_gazebo_fortress/hook/ament_prefix_path.dsv'
+[0.828s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/originbot_gazebo_fortress/hook/ament_prefix_path.sh'
+[0.829s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.829s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.832s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_gazebo_harmonic' with build type 'ament_python'
+[0.832s] Level 1:colcon.colcon_core.shell:create_environment_hook('originbot_gazebo_harmonic', 'ament_prefix_path')
+[0.833s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic/hook/ament_prefix_path.ps1'
+[0.833s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic/hook/ament_prefix_path.dsv'
+[0.833s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic/hook/ament_prefix_path.sh'
+[0.834s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.834s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.837s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_navigation' with build type 'ament_cmake'
+[0.838s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_navigation'
+[0.838s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.838s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.845s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lzh/Desktop/originbot_ws/build/originbot_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_msgs -DCMAKE_INSTALL_PREFIX=/home/lzh/Desktop/originbot_ws/install/originbot_msgs
+[1.127s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_deeplearning/line_follower_model'
+[1.127s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.127s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.134s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lzh/Desktop/originbot_ws/build/originbot_app': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_app -DCMAKE_INSTALL_PREFIX=/home/lzh/Desktop/originbot_ws/install/originbot_app
+[1.442s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_description'
+[1.442s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.442s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.666s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_gazebo'
+[1.667s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.667s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.876s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_gazebo_fortress'
+[1.876s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.876s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.132s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_gazebo_harmonic'
+[2.132s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.132s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.147s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lzh/Desktop/originbot_ws/build/originbot_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_navigation -DCMAKE_INSTALL_PREFIX=/home/lzh/Desktop/originbot_ws/install/originbot_navigation
+[2.846s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_deeplearning/line_follower_model': PYTHONPATH=/home/lzh/Desktop/originbot_ws/build/line_follower_model/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lzh/Desktop/originbot_ws/install/line_follower_model/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/line_follower_model build --build-base /home/lzh/Desktop/originbot_ws/build/line_follower_model/build install --record /home/lzh/Desktop/originbot_ws/build/line_follower_model/install.log --single-version-externally-managed install_data
+[2.854s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_description': PYTHONPATH=/home/lzh/Desktop/originbot_ws/build/originbot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lzh/Desktop/originbot_ws/install/originbot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/originbot_description build --build-base /home/lzh/Desktop/originbot_ws/build/originbot_description/build install --record /home/lzh/Desktop/originbot_ws/build/originbot_description/install.log --single-version-externally-managed install_data
+[2.862s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_gazebo_fortress': PYTHONPATH=/home/lzh/Desktop/originbot_ws/build/originbot_gazebo_fortress/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/originbot_gazebo_fortress build --build-base /home/lzh/Desktop/originbot_ws/build/originbot_gazebo_fortress/build install --record /home/lzh/Desktop/originbot_ws/build/originbot_gazebo_fortress/install.log --single-version-externally-managed install_data
+[2.871s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_gazebo': PYTHONPATH=/home/lzh/Desktop/originbot_ws/build/originbot_gazebo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lzh/Desktop/originbot_ws/install/originbot_gazebo/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/originbot_gazebo build --build-base /home/lzh/Desktop/originbot_ws/build/originbot_gazebo/build install --record /home/lzh/Desktop/originbot_ws/build/originbot_gazebo/install.log --single-version-externally-managed install_data
+[2.871s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_gazebo_harmonic': PYTHONPATH=/home/lzh/Desktop/originbot_ws/build/originbot_gazebo_harmonic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/originbot_gazebo_harmonic build --build-base /home/lzh/Desktop/originbot_ws/build/originbot_gazebo_harmonic/build install --record /home/lzh/Desktop/originbot_ws/build/originbot_gazebo_harmonic/install.log --single-version-externally-managed install_data
+[3.068s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lzh/Desktop/originbot_ws/build/originbot_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_navigation -DCMAKE_INSTALL_PREFIX=/home/lzh/Desktop/originbot_ws/install/originbot_navigation
+[3.068s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lzh/Desktop/originbot_ws/build/originbot_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lzh/Desktop/originbot_ws/build/originbot_navigation -- -j8 -l8
+[3.141s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lzh/Desktop/originbot_ws/build/originbot_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_msgs -DCMAKE_INSTALL_PREFIX=/home/lzh/Desktop/originbot_ws/install/originbot_msgs
+[3.141s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lzh/Desktop/originbot_ws/build/originbot_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lzh/Desktop/originbot_ws/build/originbot_msgs -- -j8 -l8
+[3.157s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lzh/Desktop/originbot_ws/build/originbot_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lzh/Desktop/originbot_ws/build/originbot_navigation -- -j8 -l8
+[3.173s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lzh/Desktop/originbot_ws/build/originbot_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/lzh/Desktop/originbot_ws/build/originbot_navigation
+[3.189s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_gazebo' returned '0': PYTHONPATH=/home/lzh/Desktop/originbot_ws/build/originbot_gazebo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lzh/Desktop/originbot_ws/install/originbot_gazebo/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/originbot_gazebo build --build-base /home/lzh/Desktop/originbot_ws/build/originbot_gazebo/build install --record /home/lzh/Desktop/originbot_ws/build/originbot_gazebo/install.log --single-version-externally-managed install_data
+[3.215s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo' for CMake module files
+[3.215s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo' for CMake config files
+[3.216s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo/lib'
+[3.216s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo/bin'
+[3.217s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo/lib/pkgconfig/originbot_gazebo.pc'
+[3.217s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo/lib/python3.10/site-packages'
+[3.217s] Level 1:colcon.colcon_core.shell:create_environment_hook('originbot_gazebo', 'pythonpath')
+[3.217s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo/share/originbot_gazebo/hook/pythonpath.ps1'
+[3.217s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo/share/originbot_gazebo/hook/pythonpath.dsv'
+[3.218s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo/share/originbot_gazebo/hook/pythonpath.sh'
+[3.219s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo/bin'
+[3.219s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(originbot_gazebo)
+[3.219s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo/share/originbot_gazebo/package.ps1'
+[3.222s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo/share/originbot_gazebo/package.dsv'
+[3.224s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo/share/originbot_gazebo/package.sh'
+[3.225s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo/share/originbot_gazebo/package.bash'
+[3.227s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo/share/originbot_gazebo/package.zsh'
+[3.228s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lzh/Desktop/originbot_ws/install/originbot_gazebo/share/colcon-core/packages/originbot_gazebo)
+[3.232s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_qrcode_detect' with build type 'ament_cmake'
+[3.232s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_qrcode_detect'
+[3.232s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.232s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.245s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress' for CMake module files
+[3.246s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_gazebo_fortress' returned '0': PYTHONPATH=/home/lzh/Desktop/originbot_ws/build/originbot_gazebo_fortress/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/originbot_gazebo_fortress build --build-base /home/lzh/Desktop/originbot_ws/build/originbot_gazebo_fortress/build install --record /home/lzh/Desktop/originbot_ws/build/originbot_gazebo_fortress/install.log --single-version-externally-managed install_data
+[3.246s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress' for CMake config files
+[3.247s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/lib'
+[3.247s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/bin'
+[3.247s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/lib/pkgconfig/originbot_gazebo_fortress.pc'
+[3.247s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/lib/python3.10/site-packages'
+[3.247s] Level 1:colcon.colcon_core.shell:create_environment_hook('originbot_gazebo_fortress', 'pythonpath')
+[3.247s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/originbot_gazebo_fortress/hook/pythonpath.ps1'
+[3.248s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/originbot_gazebo_fortress/hook/pythonpath.dsv'
+[3.248s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/originbot_gazebo_fortress/hook/pythonpath.sh'
+[3.249s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/bin'
+[3.249s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(originbot_gazebo_fortress)
+[3.249s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/originbot_gazebo_fortress/package.ps1'
+[3.250s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/originbot_gazebo_fortress/package.dsv'
+[3.250s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/originbot_gazebo_fortress/package.sh'
+[3.251s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/originbot_gazebo_fortress/package.bash'
+[3.251s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/originbot_gazebo_fortress/package.zsh'
+[3.252s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/colcon-core/packages/originbot_gazebo_fortress)
+[3.254s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_send_goal' with build type 'ament_cmake'
+[3.254s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_send_goal'
+[3.254s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.254s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.260s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/line_follower_model' for CMake module files
+[3.260s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_deeplearning/line_follower_model' returned '0': PYTHONPATH=/home/lzh/Desktop/originbot_ws/build/line_follower_model/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lzh/Desktop/originbot_ws/install/line_follower_model/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/line_follower_model build --build-base /home/lzh/Desktop/originbot_ws/build/line_follower_model/build install --record /home/lzh/Desktop/originbot_ws/build/line_follower_model/install.log --single-version-externally-managed install_data
+[3.261s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/line_follower_model' for CMake config files
+[3.262s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/line_follower_model/lib'
+[3.262s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/line_follower_model/bin'
+[3.262s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/line_follower_model/lib/pkgconfig/line_follower_model.pc'
+[3.262s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/line_follower_model/lib/python3.10/site-packages'
+[3.262s] Level 1:colcon.colcon_core.shell:create_environment_hook('line_follower_model', 'pythonpath')
+[3.263s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzh/Desktop/originbot_ws/install/line_follower_model/share/line_follower_model/hook/pythonpath.ps1'
+[3.263s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lzh/Desktop/originbot_ws/install/line_follower_model/share/line_follower_model/hook/pythonpath.dsv'
+[3.264s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzh/Desktop/originbot_ws/install/line_follower_model/share/line_follower_model/hook/pythonpath.sh'
+[3.264s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/line_follower_model/bin'
+[3.264s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(line_follower_model)
+[3.264s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/line_follower_model/share/line_follower_model/package.ps1'
+[3.265s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lzh/Desktop/originbot_ws/install/line_follower_model/share/line_follower_model/package.dsv'
+[3.265s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/line_follower_model/share/line_follower_model/package.sh'
+[3.265s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/line_follower_model/share/line_follower_model/package.bash'
+[3.266s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/line_follower_model/share/line_follower_model/package.zsh'
+[3.266s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lzh/Desktop/originbot_ws/install/line_follower_model/share/colcon-core/packages/line_follower_model)
+[3.267s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(originbot_navigation)
+[3.267s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_navigation' for CMake module files
+[3.268s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_navigation' for CMake config files
+[3.269s] Level 1:colcon.colcon_core.shell:create_environment_hook('originbot_navigation', 'cmake_prefix_path')
+[3.269s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/hook/cmake_prefix_path.ps1'
+[3.270s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/hook/cmake_prefix_path.dsv'
+[3.270s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lzh/Desktop/originbot_ws/build/originbot_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/lzh/Desktop/originbot_ws/build/originbot_navigation
+[3.271s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/hook/cmake_prefix_path.sh'
+[3.272s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_navigation/bin'
+[3.272s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_navigation/lib/pkgconfig/originbot_navigation.pc'
+[3.272s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_navigation/lib/python3.10/site-packages'
+[3.272s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_navigation/bin'
+[3.272s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/package.ps1'
+[3.272s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/package.dsv'
+[3.273s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/package.sh'
+[3.273s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/package.bash'
+[3.274s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/package.zsh'
+[3.274s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/colcon-core/packages/originbot_navigation)
+[3.274s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(originbot_navigation)
+[3.275s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_navigation' for CMake module files
+[3.275s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_navigation' for CMake config files
+[3.275s] Level 1:colcon.colcon_core.shell:create_environment_hook('originbot_navigation', 'cmake_prefix_path')
+[3.275s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/hook/cmake_prefix_path.ps1'
+[3.276s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/hook/cmake_prefix_path.dsv'
+[3.276s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/hook/cmake_prefix_path.sh'
+[3.277s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_navigation/bin'
+[3.277s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_navigation/lib/pkgconfig/originbot_navigation.pc'
+[3.277s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_navigation/lib/python3.10/site-packages'
+[3.277s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_navigation/bin'
+[3.278s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/package.ps1'
+[3.278s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/package.dsv'
+[3.279s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/package.sh'
+[3.279s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/package.bash'
+[3.279s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/package.zsh'
+[3.280s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/colcon-core/packages/originbot_navigation)
+[3.280s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_description' for CMake module files
+[3.281s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_description' for CMake config files
+[3.282s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_description' returned '0': PYTHONPATH=/home/lzh/Desktop/originbot_ws/build/originbot_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lzh/Desktop/originbot_ws/install/originbot_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/originbot_description build --build-base /home/lzh/Desktop/originbot_ws/build/originbot_description/build install --record /home/lzh/Desktop/originbot_ws/build/originbot_description/install.log --single-version-externally-managed install_data
+[3.282s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_description/lib'
+[3.282s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_description/bin'
+[3.282s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_description/lib/pkgconfig/originbot_description.pc'
+[3.283s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_description/lib/python3.10/site-packages'
+[3.283s] Level 1:colcon.colcon_core.shell:create_environment_hook('originbot_description', 'pythonpath')
+[3.283s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzh/Desktop/originbot_ws/install/originbot_description/share/originbot_description/hook/pythonpath.ps1'
+[3.283s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lzh/Desktop/originbot_ws/install/originbot_description/share/originbot_description/hook/pythonpath.dsv'
+[3.284s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzh/Desktop/originbot_ws/install/originbot_description/share/originbot_description/hook/pythonpath.sh'
+[3.284s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_description/bin'
+[3.284s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(originbot_description)
+[3.285s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_description/share/originbot_description/package.ps1'
+[3.285s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lzh/Desktop/originbot_ws/install/originbot_description/share/originbot_description/package.dsv'
+[3.285s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_description/share/originbot_description/package.sh'
+[3.286s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_description/share/originbot_description/package.bash'
+[3.286s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_description/share/originbot_description/package.zsh'
+[3.286s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lzh/Desktop/originbot_ws/install/originbot_description/share/colcon-core/packages/originbot_description)
+[3.287s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_viz' with build type 'ament_python'
+[3.287s] Level 1:colcon.colcon_core.shell:create_environment_hook('originbot_viz', 'ament_prefix_path')
+[3.288s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzh/Desktop/originbot_ws/install/originbot_viz/share/originbot_viz/hook/ament_prefix_path.ps1'
+[3.289s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lzh/Desktop/originbot_ws/install/originbot_viz/share/originbot_viz/hook/ament_prefix_path.dsv'
+[3.289s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzh/Desktop/originbot_ws/install/originbot_viz/share/originbot_viz/hook/ament_prefix_path.sh'
+[3.290s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.290s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.299s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic' for CMake module files
+[3.305s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic' for CMake config files
+[3.306s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/lib'
+[3.307s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/bin'
+[3.307s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/lib/pkgconfig/originbot_gazebo_harmonic.pc'
+[3.307s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/lib/python3.10/site-packages'
+[3.307s] Level 1:colcon.colcon_core.shell:create_environment_hook('originbot_gazebo_harmonic', 'pythonpath')
+[3.307s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic/hook/pythonpath.ps1'
+[3.308s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lzh/Desktop/originbot_ws/build/originbot_qrcode_detect': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_qrcode_detect -DCMAKE_INSTALL_PREFIX=/home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect
+[3.309s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_gazebo_harmonic' returned '0': PYTHONPATH=/home/lzh/Desktop/originbot_ws/build/originbot_gazebo_harmonic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/originbot_gazebo_harmonic build --build-base /home/lzh/Desktop/originbot_ws/build/originbot_gazebo_harmonic/build install --record /home/lzh/Desktop/originbot_ws/build/originbot_gazebo_harmonic/install.log --single-version-externally-managed install_data
+[3.309s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic/hook/pythonpath.dsv'
+[3.310s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic/hook/pythonpath.sh'
+[3.311s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/bin'
+[3.311s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(originbot_gazebo_harmonic)
+[3.311s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic/package.ps1'
+[3.312s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic/package.dsv'
+[3.313s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic/package.sh'
+[3.313s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic/package.bash'
+[3.314s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/originbot_gazebo_harmonic/package.zsh'
+[3.314s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_harmonic/share/colcon-core/packages/originbot_gazebo_harmonic)
+[3.317s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lzh/Desktop/originbot_ws/build/originbot_app' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_app -DCMAKE_INSTALL_PREFIX=/home/lzh/Desktop/originbot_ws/install/originbot_app
+[3.317s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lzh/Desktop/originbot_ws/build/originbot_app': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lzh/Desktop/originbot_ws/build/originbot_app -- -j8 -l8
+[3.322s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lzh/Desktop/originbot_ws/build/originbot_send_goal': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_send_goal -DCMAKE_INSTALL_PREFIX=/home/lzh/Desktop/originbot_ws/install/originbot_send_goal
+[3.651s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_viz'
+[3.651s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.651s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.332s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_viz': PYTHONPATH=/home/lzh/Desktop/originbot_ws/build/originbot_viz/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lzh/Desktop/originbot_ws/install/originbot_viz/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/originbot_viz build --build-base /home/lzh/Desktop/originbot_ws/build/originbot_viz/build install --record /home/lzh/Desktop/originbot_ws/build/originbot_viz/install.log --single-version-externally-managed install_data
+[5.276s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_viz' for CMake module files
+[5.277s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_viz' returned '0': PYTHONPATH=/home/lzh/Desktop/originbot_ws/build/originbot_viz/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lzh/Desktop/originbot_ws/install/originbot_viz/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/originbot_viz build --build-base /home/lzh/Desktop/originbot_ws/build/originbot_viz/build install --record /home/lzh/Desktop/originbot_ws/build/originbot_viz/install.log --single-version-externally-managed install_data
+[5.278s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_viz' for CMake config files
+[5.279s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_viz/lib'
+[5.279s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_viz/bin'
+[5.279s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_viz/lib/pkgconfig/originbot_viz.pc'
+[5.279s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_viz/lib/python3.10/site-packages'
+[5.279s] Level 1:colcon.colcon_core.shell:create_environment_hook('originbot_viz', 'pythonpath')
+[5.280s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzh/Desktop/originbot_ws/install/originbot_viz/share/originbot_viz/hook/pythonpath.ps1'
+[5.285s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lzh/Desktop/originbot_ws/install/originbot_viz/share/originbot_viz/hook/pythonpath.dsv'
+[5.286s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lzh/Desktop/originbot_ws/install/originbot_viz/share/originbot_viz/hook/pythonpath.sh'
+[5.286s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_viz/bin'
+[5.286s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(originbot_viz)
+[5.286s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_viz/share/originbot_viz/package.ps1'
+[5.287s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lzh/Desktop/originbot_ws/install/originbot_viz/share/originbot_viz/package.dsv'
+[5.288s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_viz/share/originbot_viz/package.sh'
+[5.288s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_viz/share/originbot_viz/package.bash'
+[5.291s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_viz/share/originbot_viz/package.zsh'
+[5.292s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lzh/Desktop/originbot_ws/install/originbot_viz/share/colcon-core/packages/originbot_viz)
+[7.162s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lzh/Desktop/originbot_ws/build/originbot_send_goal' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_send_goal -DCMAKE_INSTALL_PREFIX=/home/lzh/Desktop/originbot_ws/install/originbot_send_goal
+[7.162s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lzh/Desktop/originbot_ws/build/originbot_send_goal': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lzh/Desktop/originbot_ws/build/originbot_send_goal -- -j8 -l8
+[7.306s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lzh/Desktop/originbot_ws/build/originbot_qrcode_detect' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_qrcode_detect -DCMAKE_INSTALL_PREFIX=/home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect
+[7.350s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(originbot_qrcode_detect)
+[7.351s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect' for CMake module files
+[7.352s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect' for CMake config files
+[7.352s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/bin'
+[7.353s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/lib/pkgconfig/originbot_qrcode_detect.pc'
+[7.356s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/lib/python3.10/site-packages'
+[7.357s] Level 1:colcon.colcon_core.environment:checking '/home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/bin'
+[7.358s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/originbot_qrcode_detect/package.ps1'
+[7.359s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/originbot_qrcode_detect/package.dsv'
+[7.359s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/originbot_qrcode_detect/package.sh'
+[7.360s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/originbot_qrcode_detect/package.bash'
+[7.364s] INFO:colcon.colcon_core.shell:Creating package script '/home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/originbot_qrcode_detect/package.zsh'
+[7.368s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/colcon-core/packages/originbot_qrcode_detect)
+[28.605s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[28.605s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[28.605s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '1'
+[28.605s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[28.614s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[28.614s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[28.614s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[28.639s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[28.639s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lzh/Desktop/originbot_ws/install/local_setup.ps1'
+[28.640s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/lzh/Desktop/originbot_ws/install/_local_setup_util_ps1.py'
+[28.642s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lzh/Desktop/originbot_ws/install/setup.ps1'
+[28.644s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lzh/Desktop/originbot_ws/install/local_setup.sh'
+[28.645s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/lzh/Desktop/originbot_ws/install/_local_setup_util_sh.py'
+[28.645s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lzh/Desktop/originbot_ws/install/setup.sh'
+[28.646s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lzh/Desktop/originbot_ws/install/local_setup.bash'
+[28.647s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lzh/Desktop/originbot_ws/install/setup.bash'
+[28.648s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lzh/Desktop/originbot_ws/install/local_setup.zsh'
+[28.649s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lzh/Desktop/originbot_ws/install/setup.zsh'

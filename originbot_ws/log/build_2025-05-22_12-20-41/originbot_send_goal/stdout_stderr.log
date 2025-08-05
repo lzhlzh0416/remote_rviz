@@ -1,0 +1,20 @@
+[35m[1mConsolidate compiler generated dependencies of target send_goal_node[0m
+[100%] Built target send_goal_node
+-- Install configuration: ""
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_send_goal/lib/originbot_send_goal/send_goal_node
+-- Set runtime path of "/home/lzh/Desktop/originbot_ws/install/originbot_send_goal/lib/originbot_send_goal/send_goal_node" to ""
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_send_goal/share/ament_index/resource_index/package_run_dependencies/originbot_send_goal
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_send_goal/share/ament_index/resource_index/parent_prefix_path/originbot_send_goal
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_send_goal/share/originbot_send_goal/environment/ament_prefix_path.sh
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_send_goal/share/originbot_send_goal/environment/ament_prefix_path.dsv
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_send_goal/share/originbot_send_goal/environment/path.sh
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_send_goal/share/originbot_send_goal/environment/path.dsv
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_send_goal/share/originbot_send_goal/local_setup.bash
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_send_goal/share/originbot_send_goal/local_setup.sh
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_send_goal/share/originbot_send_goal/local_setup.zsh
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_send_goal/share/originbot_send_goal/local_setup.dsv
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_send_goal/share/originbot_send_goal/package.dsv
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_send_goal/share/ament_index/resource_index/packages/originbot_send_goal
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_send_goal/share/originbot_send_goal/cmake/originbot_send_goalConfig.cmake
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_send_goal/share/originbot_send_goal/cmake/originbot_send_goalConfig-version.cmake
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_send_goal/share/originbot_send_goal/package.xml

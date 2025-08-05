@@ -1,0 +1,51 @@
+[2.035s] Invoking command in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_gazebo_fortress': PYTHONPATH=/home/lzh/Desktop/originbot_ws/build/originbot_gazebo_fortress/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/originbot_gazebo_fortress build --build-base /home/lzh/Desktop/originbot_ws/build/originbot_gazebo_fortress/build install --record /home/lzh/Desktop/originbot_ws/build/originbot_gazebo_fortress/install.log --single-version-externally-managed install_data
+[2.276s] running egg_info
+[2.276s] creating ../../../build/originbot_gazebo_fortress/originbot_gazebo_fortress.egg-info
+[2.276s] writing ../../../build/originbot_gazebo_fortress/originbot_gazebo_fortress.egg-info/PKG-INFO
+[2.277s] writing dependency_links to ../../../build/originbot_gazebo_fortress/originbot_gazebo_fortress.egg-info/dependency_links.txt
+[2.277s] writing entry points to ../../../build/originbot_gazebo_fortress/originbot_gazebo_fortress.egg-info/entry_points.txt
+[2.277s] writing requirements to ../../../build/originbot_gazebo_fortress/originbot_gazebo_fortress.egg-info/requires.txt
+[2.277s] writing top-level names to ../../../build/originbot_gazebo_fortress/originbot_gazebo_fortress.egg-info/top_level.txt
+[2.277s] writing manifest file '../../../build/originbot_gazebo_fortress/originbot_gazebo_fortress.egg-info/SOURCES.txt'
+[2.281s] reading manifest file '../../../build/originbot_gazebo_fortress/originbot_gazebo_fortress.egg-info/SOURCES.txt'
+[2.282s] writing manifest file '../../../build/originbot_gazebo_fortress/originbot_gazebo_fortress.egg-info/SOURCES.txt'
+[2.282s] running build
+[2.282s] running build_py
+[2.282s] creating /home/lzh/Desktop/originbot_ws/build/originbot_gazebo_fortress/build
+[2.282s] creating /home/lzh/Desktop/originbot_ws/build/originbot_gazebo_fortress/build/lib
+[2.282s] creating /home/lzh/Desktop/originbot_ws/build/originbot_gazebo_fortress/build/lib/originbot_gazebo_fortress
+[2.282s] copying originbot_gazebo_fortress/__init__.py -> /home/lzh/Desktop/originbot_ws/build/originbot_gazebo_fortress/build/lib/originbot_gazebo_fortress
+[2.282s] running install
+[2.282s] running install_lib
+[2.282s] creating /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/lib/python3.10/site-packages/originbot_gazebo_fortress
+[2.282s] copying /home/lzh/Desktop/originbot_ws/build/originbot_gazebo_fortress/build/lib/originbot_gazebo_fortress/__init__.py -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/lib/python3.10/site-packages/originbot_gazebo_fortress
+[2.283s] byte-compiling /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/lib/python3.10/site-packages/originbot_gazebo_fortress/__init__.py to __init__.cpython-310.pyc
+[2.285s] running install_data
+[2.285s] creating /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/ament_index
+[2.285s] creating /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/ament_index/resource_index
+[2.285s] creating /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/ament_index/resource_index/packages
+[2.285s] copying resource/originbot_gazebo_fortress -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/ament_index/resource_index/packages
+[2.285s] copying package.xml -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/originbot_gazebo_fortress
+[2.285s] creating /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/originbot_gazebo_fortress/launch
+[2.285s] copying launch/load_originbot_into_gazebo_fortress.launch.py -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/originbot_gazebo_fortress/launch
+[2.285s] copying launch/load_originbot_into_maze_gazebo.launch.py -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/originbot_gazebo_fortress/launch
+[2.286s] creating /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/originbot_gazebo_fortress/urdf
+[2.286s] copying urdf/originbot_with_rgbd_gazebo.xacro -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/originbot_gazebo_fortress/urdf
+[2.286s] copying urdf/originbot_gazebo.xacro -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/originbot_gazebo_fortress/urdf
+[2.290s] copying urdf/rgbd_gazebo.xacro -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/originbot_gazebo_fortress/urdf
+[2.290s] copying urdf/camera_gazebo.xacro -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/originbot_gazebo_fortress/urdf
+[2.290s] copying urdf/base_gazebo.xacro -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/originbot_gazebo_fortress/urdf
+[2.290s] copying urdf/lidar_gazebo.xacro -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/originbot_gazebo_fortress/urdf
+[2.290s] creating /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/originbot_gazebo_fortress/urdf/sensors
+[2.290s] creating /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/originbot_gazebo_fortress/worlds
+[2.290s] copying worlds/depot.sdf -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/originbot_gazebo_fortress/worlds
+[2.290s] copying worlds/empty.sdf -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/originbot_gazebo_fortress/worlds
+[2.290s] copying worlds/maze.sdf -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/originbot_gazebo_fortress/worlds
+[2.290s] creating /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/originbot_gazebo_fortress/rviz
+[2.290s] creating /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/originbot_gazebo_fortress/config
+[2.290s] copying config/ros_gz_bridge_originbot.yaml -> /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/share/originbot_gazebo_fortress/config
+[2.290s] running install_egg_info
+[2.290s] Copying ../../../build/originbot_gazebo_fortress/originbot_gazebo_fortress.egg-info to /home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/lib/python3.10/site-packages/originbot_gazebo_fortress-0.0.0-py3.10.egg-info
+[2.291s] running install_scripts
+[2.314s] writing list of installed files to '/home/lzh/Desktop/originbot_ws/build/originbot_gazebo_fortress/install.log'
+[2.418s] Invoked command in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_gazebo_fortress' returned '0': PYTHONPATH=/home/lzh/Desktop/originbot_ws/build/originbot_gazebo_fortress/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lzh/Desktop/originbot_ws/install/originbot_gazebo_fortress/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/originbot_gazebo_fortress build --build-base /home/lzh/Desktop/originbot_ws/build/originbot_gazebo_fortress/build install --record /home/lzh/Desktop/originbot_ws/build/originbot_gazebo_fortress/install.log --single-version-externally-managed install_data

@@ -1,0 +1,58 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found nav2_bringup: 1.1.18 (/opt/ros/humble/share/nav2_bringup/cmake)
+-- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'copyright' to check source files copyright and LICENSE
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/lzh/Desktop/originbot_ws/build/originbot_navigation
+-- Install configuration: ""
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/launch
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/launch/nav_bringup_gazebo.launch.py
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/launch/nav2_carto.py
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/launch/rtab_scan_gazebo.launch.py
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/launch/rtab_rgbd_gazebo.launch.py
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/launch/cartographer_gazebo.launch.py
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/param
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/param/originbot_nav2.yaml
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/maps
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/maps/my_map.yaml
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/maps/my_map.pgm
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/maps/cloister.yaml
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/maps/cloister.pgm
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/config
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/config/lds_2d.lua
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/rviz
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/rviz/slam.rviz
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/rviz/navigation.rviz
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/ament_index/resource_index/package_run_dependencies/originbot_navigation
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/ament_index/resource_index/parent_prefix_path/originbot_navigation
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/environment/ament_prefix_path.sh
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/environment/ament_prefix_path.dsv
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/environment/path.sh
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/environment/path.dsv
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/local_setup.bash
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/local_setup.sh
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/local_setup.zsh
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/local_setup.dsv
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/package.dsv
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/ament_index/resource_index/packages/originbot_navigation
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/cmake/originbot_navigationConfig.cmake
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/cmake/originbot_navigationConfig-version.cmake
+-- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_navigation/share/originbot_navigation/package.xml

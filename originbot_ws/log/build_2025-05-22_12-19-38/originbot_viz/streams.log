@@ -1,0 +1,45 @@
+[1.044s] Invoking command in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_viz': PYTHONPATH=/home/lzh/Desktop/originbot_ws/build/originbot_viz/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lzh/Desktop/originbot_ws/install/originbot_viz/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/originbot_viz build --build-base /home/lzh/Desktop/originbot_ws/build/originbot_viz/build install --record /home/lzh/Desktop/originbot_ws/build/originbot_viz/install.log --single-version-externally-managed install_data
+[1.834s] running egg_info
+[1.838s] creating ../../../build/originbot_viz/originbot_viz.egg-info
+[1.838s] writing ../../../build/originbot_viz/originbot_viz.egg-info/PKG-INFO
+[1.838s] writing dependency_links to ../../../build/originbot_viz/originbot_viz.egg-info/dependency_links.txt
+[1.838s] writing entry points to ../../../build/originbot_viz/originbot_viz.egg-info/entry_points.txt
+[1.838s] writing requirements to ../../../build/originbot_viz/originbot_viz.egg-info/requires.txt
+[1.842s] writing top-level names to ../../../build/originbot_viz/originbot_viz.egg-info/top_level.txt
+[1.842s] writing manifest file '../../../build/originbot_viz/originbot_viz.egg-info/SOURCES.txt'
+[1.844s] reading manifest file '../../../build/originbot_viz/originbot_viz.egg-info/SOURCES.txt'
+[1.845s] writing manifest file '../../../build/originbot_viz/originbot_viz.egg-info/SOURCES.txt'
+[1.845s] running build
+[1.845s] running build_py
+[1.845s] creating /home/lzh/Desktop/originbot_ws/build/originbot_viz/build
+[1.846s] creating /home/lzh/Desktop/originbot_ws/build/originbot_viz/build/lib
+[1.846s] creating /home/lzh/Desktop/originbot_ws/build/originbot_viz/build/lib/originbot_viz
+[1.851s] copying originbot_viz/__init__.py -> /home/lzh/Desktop/originbot_ws/build/originbot_viz/build/lib/originbot_viz
+[1.851s] running install
+[1.851s] running install_lib
+[1.851s] creating /home/lzh/Desktop/originbot_ws/install/originbot_viz/lib/python3.10/site-packages/originbot_viz
+[1.851s] copying /home/lzh/Desktop/originbot_ws/build/originbot_viz/build/lib/originbot_viz/__init__.py -> /home/lzh/Desktop/originbot_ws/install/originbot_viz/lib/python3.10/site-packages/originbot_viz
+[1.851s] byte-compiling /home/lzh/Desktop/originbot_ws/install/originbot_viz/lib/python3.10/site-packages/originbot_viz/__init__.py to __init__.cpython-310.pyc
+[1.851s] running install_data
+[1.851s] creating /home/lzh/Desktop/originbot_ws/install/originbot_viz/share/ament_index
+[1.851s] creating /home/lzh/Desktop/originbot_ws/install/originbot_viz/share/ament_index/resource_index
+[1.851s] creating /home/lzh/Desktop/originbot_ws/install/originbot_viz/share/ament_index/resource_index/packages
+[1.851s] copying resource/originbot_viz -> /home/lzh/Desktop/originbot_ws/install/originbot_viz/share/ament_index/resource_index/packages
+[1.851s] copying package.xml -> /home/lzh/Desktop/originbot_ws/install/originbot_viz/share/originbot_viz
+[1.851s] creating /home/lzh/Desktop/originbot_ws/install/originbot_viz/share/originbot_viz/launch
+[1.851s] copying launch/display_robot_tf.launch.py -> /home/lzh/Desktop/originbot_ws/install/originbot_viz/share/originbot_viz/launch
+[1.851s] copying launch/display_navigation.launch.py -> /home/lzh/Desktop/originbot_ws/install/originbot_viz/share/originbot_viz/launch
+[1.851s] copying launch/display_imu.launch.py -> /home/lzh/Desktop/originbot_ws/install/originbot_viz/share/originbot_viz/launch
+[1.851s] copying launch/display_slam.launch.py -> /home/lzh/Desktop/originbot_ws/install/originbot_viz/share/originbot_viz/launch
+[1.851s] copying launch/display_lidar.launch.py -> /home/lzh/Desktop/originbot_ws/install/originbot_viz/share/originbot_viz/launch
+[1.852s] creating /home/lzh/Desktop/originbot_ws/install/originbot_viz/share/originbot_viz/rviz
+[1.852s] copying rviz/lidar.rviz -> /home/lzh/Desktop/originbot_ws/install/originbot_viz/share/originbot_viz/rviz
+[1.852s] copying rviz/tf.rviz -> /home/lzh/Desktop/originbot_ws/install/originbot_viz/share/originbot_viz/rviz
+[1.852s] copying rviz/slam.rviz -> /home/lzh/Desktop/originbot_ws/install/originbot_viz/share/originbot_viz/rviz
+[1.852s] copying rviz/imu.rviz -> /home/lzh/Desktop/originbot_ws/install/originbot_viz/share/originbot_viz/rviz
+[1.853s] copying rviz/navigation.rviz -> /home/lzh/Desktop/originbot_ws/install/originbot_viz/share/originbot_viz/rviz
+[1.853s] running install_egg_info
+[1.854s] Copying ../../../build/originbot_viz/originbot_viz.egg-info to /home/lzh/Desktop/originbot_ws/install/originbot_viz/lib/python3.10/site-packages/originbot_viz-0.0.0-py3.10.egg-info
+[1.855s] running install_scripts
+[1.915s] writing list of installed files to '/home/lzh/Desktop/originbot_ws/build/originbot_viz/install.log'
+[1.989s] Invoked command in '/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_viz' returned '0': PYTHONPATH=/home/lzh/Desktop/originbot_ws/build/originbot_viz/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lzh/Desktop/originbot_ws/install/originbot_viz/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/originbot_viz build --build-base /home/lzh/Desktop/originbot_ws/build/originbot_viz/build install --record /home/lzh/Desktop/originbot_ws/build/originbot_viz/install.log --single-version-externally-managed install_data

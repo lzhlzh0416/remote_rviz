@@ -1,0 +1,55 @@
+[0.055s] Invoking command in '/home/lzh/Desktop/originbot_ws/build/originbot_qrcode_detect': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_qrcode_detect -DCMAKE_INSTALL_PREFIX=/home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect
+[0.075s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.244s] -- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+[0.283s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.287s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.299s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.312s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.335s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.388s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.395s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.512s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.579s] -- Found sensor_msgs: 4.8.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.599s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[0.610s] -- Found image_transport: 3.1.11 (/opt/ros/humble/share/image_transport/cmake)
+[0.637s] -- Checking for one of the modules 'zbar'
+[0.721s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.823s] -- Added test 'copyright' to check source files copyright and LICENSE
+[0.823s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.824s] -- Configured cppcheck include dirs: 
+[0.824s] -- Configured cppcheck exclude dirs and/or files: 
+[0.826s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[0.826s] -- Configured cpplint exclude dirs and/or files: 
+[0.827s] -- Added test 'lint_cmake' to check CMake code style
+[0.828s] -- Added test 'uncrustify' to check C / C++ code style
+[0.828s] -- Configured uncrustify additional arguments: 
+[0.828s] -- Added test 'xmllint' to check XML markup files
+[0.829s] -- Configuring done
+[0.844s] -- Generating done
+[0.847s] -- Build files have been written to: /home/lzh/Desktop/originbot_ws/build/originbot_qrcode_detect
+[1.070s] Invoked command in '/home/lzh/Desktop/originbot_ws/build/originbot_qrcode_detect' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_qrcode_detect -DCMAKE_INSTALL_PREFIX=/home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect
+[1.070s] Invoking command in '/home/lzh/Desktop/originbot_ws/build/originbot_qrcode_detect': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lzh/Desktop/originbot_ws/build/originbot_qrcode_detect -- -j8 -l8
+[1.116s] [ 50%] [32mBuilding CXX object CMakeFiles/qr_decoder.dir/src/qr_decoder.cpp.o[0m
+[8.311s] [100%] [32m[1mLinking CXX executable qr_decoder[0m
+[9.022s] [100%] Built target qr_decoder
+[9.031s] Invoked command in '/home/lzh/Desktop/originbot_ws/build/originbot_qrcode_detect' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lzh/Desktop/originbot_ws/build/originbot_qrcode_detect -- -j8 -l8
+[9.033s] Invoking command in '/home/lzh/Desktop/originbot_ws/build/originbot_qrcode_detect': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/lzh/Desktop/originbot_ws/build/originbot_qrcode_detect
+[9.038s] -- Install configuration: ""
+[9.038s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/lib/originbot_qrcode_detect/qr_decoder
+[9.042s] -- Set runtime path of "/home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/lib/originbot_qrcode_detect/qr_decoder" to ""
+[9.043s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/ament_index/resource_index/package_run_dependencies/originbot_qrcode_detect
+[9.043s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/ament_index/resource_index/parent_prefix_path/originbot_qrcode_detect
+[9.043s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/originbot_qrcode_detect/environment/ament_prefix_path.sh
+[9.043s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/originbot_qrcode_detect/environment/ament_prefix_path.dsv
+[9.043s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/originbot_qrcode_detect/environment/path.sh
+[9.043s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/originbot_qrcode_detect/environment/path.dsv
+[9.043s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/originbot_qrcode_detect/local_setup.bash
+[9.043s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/originbot_qrcode_detect/local_setup.sh
+[9.044s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/originbot_qrcode_detect/local_setup.zsh
+[9.044s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/originbot_qrcode_detect/local_setup.dsv
+[9.044s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/originbot_qrcode_detect/package.dsv
+[9.044s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/ament_index/resource_index/packages/originbot_qrcode_detect
+[9.044s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/originbot_qrcode_detect/cmake/originbot_qrcode_detectConfig.cmake
+[9.044s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/originbot_qrcode_detect/cmake/originbot_qrcode_detectConfig-version.cmake
+[9.044s] -- Installing: /home/lzh/Desktop/originbot_ws/install/originbot_qrcode_detect/share/originbot_qrcode_detect/package.xml
+[9.046s] Invoked command in '/home/lzh/Desktop/originbot_ws/build/originbot_qrcode_detect' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/lzh/Desktop/originbot_ws/build/originbot_qrcode_detect

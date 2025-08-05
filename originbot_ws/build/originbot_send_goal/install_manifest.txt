@@ -1,0 +1,16 @@
+/home/lzh/Desktop/originbot_ws/install/originbot_send_goal/lib/originbot_send_goal/send_goal_node
+/home/lzh/Desktop/originbot_ws/install/originbot_send_goal/share/ament_index/resource_index/package_run_dependencies/originbot_send_goal
+/home/lzh/Desktop/originbot_ws/install/originbot_send_goal/share/ament_index/resource_index/parent_prefix_path/originbot_send_goal
+/home/lzh/Desktop/originbot_ws/install/originbot_send_goal/share/originbot_send_goal/environment/ament_prefix_path.sh
+/home/lzh/Desktop/originbot_ws/install/originbot_send_goal/share/originbot_send_goal/environment/ament_prefix_path.dsv
+/home/lzh/Desktop/originbot_ws/install/originbot_send_goal/share/originbot_send_goal/environment/path.sh
+/home/lzh/Desktop/originbot_ws/install/originbot_send_goal/share/originbot_send_goal/environment/path.dsv
+/home/lzh/Desktop/originbot_ws/install/originbot_send_goal/share/originbot_send_goal/local_setup.bash
+/home/lzh/Desktop/originbot_ws/install/originbot_send_goal/share/originbot_send_goal/local_setup.sh
+/home/lzh/Desktop/originbot_ws/install/originbot_send_goal/share/originbot_send_goal/local_setup.zsh
+/home/lzh/Desktop/originbot_ws/install/originbot_send_goal/share/originbot_send_goal/local_setup.dsv
+/home/lzh/Desktop/originbot_ws/install/originbot_send_goal/share/originbot_send_goal/package.dsv
+/home/lzh/Desktop/originbot_ws/install/originbot_send_goal/share/ament_index/resource_index/packages/originbot_send_goal
+/home/lzh/Desktop/originbot_ws/install/originbot_send_goal/share/originbot_send_goal/cmake/originbot_send_goalConfig.cmake
+/home/lzh/Desktop/originbot_ws/install/originbot_send_goal/share/originbot_send_goal/cmake/originbot_send_goalConfig-version.cmake
+/home/lzh/Desktop/originbot_ws/install/originbot_send_goal/share/originbot_send_goal/package.xml

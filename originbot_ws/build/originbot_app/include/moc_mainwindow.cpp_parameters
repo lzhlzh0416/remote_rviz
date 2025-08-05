@@ -1,0 +1,5 @@
+-I/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_app
+-I/home/lzh/Desktop/originbot_ws/build/originbot_app
+-o
+/home/lzh/Desktop/originbot_ws/build/originbot_app/include/moc_mainwindow.cpp
+/home/lzh/Desktop/originbot_ws/src/originbot_desktop/originbot_app/include/mainwindow.h

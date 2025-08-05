@@ -1,0 +1,16 @@
+/home/lzh/Desktop/originbot_ws/install/originbot_app/lib/originbot_app/originbot_app
+/home/lzh/Desktop/originbot_ws/install/originbot_app/share/ament_index/resource_index/package_run_dependencies/originbot_app
+/home/lzh/Desktop/originbot_ws/install/originbot_app/share/ament_index/resource_index/parent_prefix_path/originbot_app
+/home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/environment/ament_prefix_path.sh
+/home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/environment/ament_prefix_path.dsv
+/home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/environment/path.sh
+/home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/environment/path.dsv
+/home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/local_setup.bash
+/home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/local_setup.sh
+/home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/local_setup.zsh
+/home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/local_setup.dsv
+/home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/package.dsv
+/home/lzh/Desktop/originbot_ws/install/originbot_app/share/ament_index/resource_index/packages/originbot_app
+/home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/cmake/originbot_appConfig.cmake
+/home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/cmake/originbot_appConfig-version.cmake
+/home/lzh/Desktop/originbot_ws/install/originbot_app/share/originbot_app/package.xml
